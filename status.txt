@@ -1,0 +1,36 @@
+Pixagram witness status  https://api.pixagram.com  2026-12-06 10:41:12 UTC  (rpc 400 ms)
+NETWORK  PROGRESSING  head #2,675,371 (1s ago)  LIB #2,675,371 (lag 0)  producer cleesan  aslot 2,676,824 missed-slots 1,453  participation 100.0% (128/128)  rate 0.333 blk/s (100% of expected, 9892 blocks in 8h 14m)
+CHAIN    hived 1.30.1  majority 1.30.1  HF 1.30.0  median feed 288.170 PIXA/PXS (84 feeds, min 949.653 max 227.214)  VESTS:PIXA 1.000000  scheduled 21/21  witnesses 27 (21 active, 5 standby, 1 disabled)
+BLOCKS   window 300 (#2,675,072–#2,675,371, 14m 57s)  txs 164  missed slots in window 0
+SCHEDULE matus rex larry top.witness katka7 chainguard aliento nodeprime boitata lukas123654 whale merlion elmerlin waynebockts juraj04 arm.witness anti [cleesan] >majso blockforge stormwind  (reshuffle every 21 blocks, next at #2,675,379 in 8)
+HEALTH   WARN (exit 1)
+WITNESSES
+   #  witness      status    votes(M)       ≈PIXA  share  missed  Δprev  produced  last block               feed       feed age  version  flags         
+   1  rex          active      11.031  11,031,102  10.7%      28     +0        14  #2,675,346 (1m 15s ago)  961.523    58m 40s   1.30.1   -             
+   2  nodeprime    active      10.978  10,978,034  10.7%      93     +0        15  #2,675,361 (30s ago)     799.901    9m 19s    1.30.1   -             
+   3  blockforge   active      10.973  10,973,005  10.7%     252     +0        14  #2,675,339 (1m 36s ago)  1,094.640  27m 58s   1.30.1   -             
+   4  merlion      active      10.949  10,949,035  10.7%     185     +0        14  #2,675,365 (18s ago)     892.968    47m 58s   1.30.1   -             
+   5  boitata      active      10.948  10,948,263  10.7%     121     +0        14  #2,675,362 (27s ago)     727.572    15m 55s   1.30.1   -             
+   6  top.witness  active      10.943  10,943,359  10.7%      13     +0        13  #2,675,358 (39s ago)     1,094.640  17m 19s   1.30.1   -             
+   7  elmerlin     active       3.953   3,952,756   3.9%       3     +0        15  #2,675,366 (15s ago)     961.687    14m 31s   1.30.1   -             
+   8  matus        active       3.890   3,889,726   3.8%     245     +0        14  #2,675,345 (1m 18s ago)  1,094.640  38m 55s   1.30.1   -             
+   9  anti         active       3.826   3,826,391   3.7%      58     +0        15  #2,675,370 (3s ago)      961.687    3m 34s    1.30.1   -             
+  10  chainguard   active       3.731   3,731,154   3.6%      10     +0        15  #2,675,359 (36s ago)     899.053    10m 37s   1.30.1   -             
+  11  aliento      active       2.665   2,664,621   2.6%      24     +0        14  #2,675,360 (33s ago)     786.000    14h 55m   1.30.1   -             
+  12  initminer    disabled     2.087   2,087,214   2.0%      29     +0         0  #970,717 (59d 4h ago)    51.833     59d 5h    1.30.0   disabled      
+  13  whale        active       1.734   1,733,713   1.7%      22     +0        14  #2,675,364 (21s ago)     51.000     48m 10s   1.30.1   -             
+  14  juraj04      active       1.657   1,657,373   1.6%      61     +0        15  #2,675,368 (9s ago)      1,094.640  46m 58s   1.30.1   -             
+  15  arm.witness  active       1.642   1,642,274   1.6%       8     +0        15  #2,675,369 (6s ago)      1,094.640  2m 7s     1.30.1   -             
+  16  majso        active       1.642   1,642,274   1.6%       7     +0        13  #2,675,341 (1m 30s ago)  1,094.640  23m 58s   1.30.1   -             
+  17  cleesan*     active       1.626   1,626,095   1.6%       0     +0        15  #2,675,371 (0s ago)      1,094.640  3m 22s    1.30.1   -             
+  18  larry        active       1.602   1,602,385   1.6%       2     +0        13  #2,675,352 (57s ago)     961.781    35m 28s   1.30.1   -             
+  19  waynebockts  active       1.397   1,397,332   1.4%       2     +0        15  #2,675,367 (12s ago)     51.833     13m 28s   1.30.1   -             
+  20  stormwind    active       1.199   1,198,636   1.2%      17     +0        14  #2,675,356 (45s ago)     1,094.640  48m 4s    1.30.1   -             
+  21  lukas123654  active       1.182   1,182,420   1.2%       6     +0        15  #2,675,363 (24s ago)     840.266    39m 52s   1.30.1   -             
+  22  katka7       active       1.181   1,181,426   1.2%       4     +0         7  #2,675,323 (2m 24s ago)  1,094.640  40m 46s   1.30.1   -             
+  23  uykodusan    standby      1.143   1,143,328   1.1%     126     +0         7  #2,675,357 (42s ago)     51.833     47m 19s   1.30.1   -             
+  24  greenmaster  standby      0.244     243,848   0.2%       0     +0         0  never                    961.687    41m 7s    0.0.0    version_behind
+  25  thorkellnft  standby      0.219     219,077   0.2%       0     +0         0  never                    961.687    38m 16s   0.0.0    version_behind
+  26  cryptobull   standby      0.190     190,207   0.2%       0     +0         0  never                    961.687    25m 4s    0.0.0    version_behind
+  27  alebrijes    standby      0.031      31,397   0.0%       0     +0         0  never                    961.687    40m 13s   0.0.0    version_behind
+  (* = current producer; Δprev = blocks missed since the previous snapshot)
