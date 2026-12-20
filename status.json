@@ -1,0 +1,5013 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-20T13:49:08.473Z",
+  "node": "https://api.pixagram.com",
+  "health": {
+    "level": "warn",
+    "exitCode": 1,
+    "network": [],
+    "witnesses": {
+      "greenmaster": [],
+      "alebrijes": [],
+      "soyilaz": [],
+      "cryptobull": [],
+      "alberto": [],
+      "whale": [],
+      "anti": [],
+      "aliento": [],
+      "uykodusan": [
+        {
+          "level": "warn",
+          "code": "missed_recent",
+          "message": "missed 19 block(s) since the previous sample"
+        }
+      ],
+      "elmerlin": [],
+      "waynebockts": [],
+      "rex": [],
+      "merlion": [],
+      "blockforge": [],
+      "chainguard": [],
+      "boitata": [],
+      "nodeprime": [],
+      "top.witness": [],
+      "lukas123654": [
+        {
+          "level": "warn",
+          "code": "version_behind",
+          "message": "running 1.30.1, behind the majority version"
+        }
+      ],
+      "cleesan": [],
+      "arm.witness": [],
+      "thorkellnft": [],
+      "initminer": [
+        {
+          "level": "info",
+          "code": "disabled",
+          "message": "signing key disabled (null key)"
+        }
+      ],
+      "matus": [],
+      "larry": [
+        {
+          "level": "info",
+          "code": "disabled",
+          "message": "signing key disabled (null key)"
+        }
+      ],
+      "majso": [
+        {
+          "level": "info",
+          "code": "disabled",
+          "message": "signing key disabled (null key)"
+        }
+      ],
+      "juraj04": [
+        {
+          "level": "warn",
+          "code": "version_behind",
+          "message": "running 1.30.1, behind the majority version"
+        }
+      ],
+      "stormwind": [
+        {
+          "level": "warn",
+          "code": "version_behind",
+          "message": "running 1.30.1, behind the majority version"
+        }
+      ],
+      "katka7": [
+        {
+          "level": "warn",
+          "code": "version_behind",
+          "message": "running 1.30.1, behind the majority version"
+        }
+      ]
+    }
+  },
+  "model": {
+    "fetchedAt": 1797774546445,
+    "node": "https://api.pixagram.com",
+    "latencyMs": 646,
+    "network": {
+      "status": "progressing",
+      "rate": {
+        "observed": 0.3324486208333985,
+        "expected": 0.3333333333333333,
+        "ratio": 0.9973458625001955,
+        "headDelta": 7318,
+        "elapsedSec": 22012.424
+      },
+      "headBlock": 3080967,
+      "headBlockId": "002f03075f06c2dc418ef4e26ae287b89cf3a0cd",
+      "headTime": "2026-12-20T13:49:06",
+      "headAgeSec": 2.47,
+      "lib": 3080967,
+      "libLag": 0,
+      "currentWitness": "nodeprime",
+      "currentAslot": 3083782,
+      "missedSlotsTotal": 2815,
+      "participationCount": 128,
+      "participationPct": 100,
+      "recentSlots": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "genesisTime": "2026-09-04T12:00:00",
+      "genesisInSec": null
+    },
+    "chain": {
+      "blockInterval": 3,
+      "maxWitnesses": 21,
+      "shutdownThreshold": 28800,
+      "maxFeedAgeSec": 604800,
+      "addressPrefix": "PIX",
+      "nodeVersion": "1.31.1",
+      "nodeRevision": "75e1cf0221289ecafad04ded7d7d94322ac9c780",
+      "chainId": "706978616772616d000000000000000000000000000000000000000000000000",
+      "majorityVersion": "1.31.1",
+      "hfCurrent": "1.30.0",
+      "hfLast": 30,
+      "hfNext": "1.31.0",
+      "hfNextTime": "2026-12-21T12:00:00",
+      "hardforkRequiredWitnesses": 17,
+      "vestingRatio": 1.0000000323280844,
+      "totalVests": 103649506.61221,
+      "totalVestingFundPixa": 103649509.963,
+      "medianFeed": {
+        "price": 1382.612,
+        "base": {
+          "amount": 1,
+          "symbol": "PXS"
+        },
+        "quote": {
+          "amount": 1382.612,
+          "symbol": "PIXA"
+        }
+      },
+      "marketMedian": 1382.612,
+      "minFeed": 1940.69,
+      "maxFeed": 603.876,
+      "feedCount": 84,
+      "medianProps": {
+        "accountCreationFee": 20,
+        "maxBlockSize": 2097152,
+        "pxsInterestRate": 0,
+        "subsidyBudget": 797,
+        "subsidyDecay": 347321
+      },
+      "supply": {
+        "pixa": 112203071.063,
+        "pxs": 273359.167,
+        "virtual": 490152735.667
+      },
+      "maxBlockSize": 2097152,
+      "pxsPrintRate": 0,
+      "pxsInterestRate": 0
+    },
+    "schedule": {
+      "shuffled": [
+        "elmerlin",
+        "alebrijes",
+        "chainguard",
+        "boitata",
+        "rex",
+        "cleesan",
+        "top.witness",
+        "aliento",
+        "alberto",
+        "lukas123654",
+        "uykodusan",
+        "whale",
+        "greenmaster",
+        "waynebockts",
+        "cryptobull",
+        "soyilaz",
+        "nodeprime",
+        "blockforge",
+        "thorkellnft",
+        "merlion",
+        "anti"
+      ],
+      "n": 21,
+      "currentIndex": 16,
+      "nextIndex": 17,
+      "nextShuffleBlock": 3080973,
+      "blocksToShuffle": 6,
+      "nextShuffleBlockRaw": 3080973,
+      "maxVoted": 20,
+      "maxRunner": 1,
+      "maxMiner": 0,
+      "electedWeight": 1,
+      "timeshareWeight": 5
+    },
+    "counts": {
+      "total": 29,
+      "active": 21,
+      "standby": 5,
+      "disabled": 3,
+      "reported": 29
+    },
+    "witnesses": [
+      {
+        "owner": "greenmaster",
+        "id": 24,
+        "rank": 1,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 18595552231905,
+        "votesVests": 18595552.231905,
+        "votesPixa": 18595552.83306358,
+        "voteShare": 0.0635024615904044,
+        "voters": 45,
+        "votersTruncated": false,
+        "totalMissed": 227,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080963,
+        "blocksSinceConfirmed": 4,
+        "secondsSinceConfirmed": 12,
+        "shutdownRisk": false,
+        "lastAslot": 3083778,
+        "slotsSinceLast": 4,
+        "producedInWindow": 14,
+        "windowShare": 0.04666666666666667,
+        "feed": {
+          "price": 1489,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1489,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T06:28:33",
+          "ageSec": 26435.47,
+          "deviationPct": 7.6947111698726705,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX7HR8coaUo8uk1p34B1mMKBPHsYvd8pMyP1EFzNRFcYme1rsQZi",
+        "url": "https://pixtopia.net/me",
+        "created": "2026-11-30T07:28:12",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616156214525851001667836825954"
+        },
+        "availableSubsidies": 320671,
+        "account": {
+          "vests": 63601.629743,
+          "delegatedVests": 51499.999445,
+          "receivedVests": 49999.998486,
+          "pixa": 2000,
+          "pxs": 0.321,
+          "witnessesVotedFor": 10,
+          "proxy": "",
+          "created": "2026-11-04T21:36:12"
+        }
+      },
+      {
+        "owner": "alebrijes",
+        "id": 26,
+        "rank": 2,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 18536955591194,
+        "votesVests": 18536955.591194,
+        "votesPixa": 18536956.190458264,
+        "voteShare": 0.06330235831411166,
+        "voters": 19,
+        "votersTruncated": false,
+        "totalMissed": 6,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080952,
+        "blocksSinceConfirmed": 15,
+        "secondsSinceConfirmed": 45,
+        "shutdownRisk": false,
+        "lastAslot": 3083767,
+        "slotsSinceLast": 15,
+        "producedInWindow": 14,
+        "windowShare": 0.04666666666666667,
+        "feed": {
+          "price": 603.038,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 603.038,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-18T19:01:03",
+          "ageSec": 154085.47,
+          "deviationPct": -56.384148264299746,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX5YTEmYtQfGobxpvxJEAFZ93EBYMWyNModC9Uhs1BvygtmQXYMp",
+        "url": "https://pixtopia.net/@alebrijes",
+        "created": "2026-12-02T07:36:36",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616156272370697696953597923316"
+        },
+        "availableSubsidies": 538229,
+        "account": {
+          "vests": 37628.515065,
+          "delegatedVests": 0,
+          "receivedVests": 0,
+          "pixa": 0,
+          "pxs": 0,
+          "witnessesVotedFor": 13,
+          "proxy": "",
+          "created": "2026-12-02T06:30:27"
+        }
+      },
+      {
+        "owner": "soyilaz",
+        "id": 27,
+        "rank": 3,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 18506083853753,
+        "votesVests": 18506083.853753,
+        "votesPixa": 18506084.45201924,
+        "voteShare": 0.06319693357078446,
+        "voters": 26,
+        "votersTruncated": false,
+        "totalMissed": 1,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080966,
+        "blocksSinceConfirmed": 1,
+        "secondsSinceConfirmed": 3,
+        "shutdownRisk": false,
+        "lastAslot": 3083781,
+        "slotsSinceLast": 1,
+        "producedInWindow": 14,
+        "windowShare": 0.04666666666666667,
+        "feed": {
+          "price": 1163.701,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1163.701,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:15:09",
+          "ageSec": 2039.47,
+          "deviationPct": -15.833147694364005,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX6V678Kre5LyLz4h6saiAB5ZEguS11tBxTiwm2davqDtDwgo8JU",
+        "url": "https://pixtopia.net/u/soyilaz",
+        "created": "2026-12-08T20:29:21",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616156302993686938273164843523"
+        },
+        "availableSubsidies": 836488,
+        "account": {
+          "vests": 11980.473152,
+          "delegatedVests": 99.999996,
+          "receivedVests": 0,
+          "pixa": 0,
+          "pxs": 0,
+          "witnessesVotedFor": 12,
+          "proxy": "",
+          "created": "2026-11-06T15:44:09"
+        }
+      },
+      {
+        "owner": "cryptobull",
+        "id": 25,
+        "rank": 4,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 18487742411742,
+        "votesVests": 18487742.411742,
+        "votesPixa": 18487743.0094153,
+        "voteShare": 0.06313429887716036,
+        "voters": 19,
+        "votersTruncated": false,
+        "totalMissed": 0,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080965,
+        "blocksSinceConfirmed": 2,
+        "secondsSinceConfirmed": 6,
+        "shutdownRisk": false,
+        "lastAslot": 3083780,
+        "slotsSinceLast": 2,
+        "producedInWindow": 14,
+        "windowShare": 0.04666666666666667,
+        "feed": {
+          "price": 1369.576,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1369.576,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:27:48",
+          "ageSec": 1280.47,
+          "deviationPct": -0.9428530925523615,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX5BiibkuZCsa45yCEWvhKse6Ra1voThfabMdXZDQnGJbSs3ttkY",
+        "url": "https://pixagram.com/@cryptobull",
+        "created": "2026-11-30T23:55:09",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616156321235773611518892260370"
+        },
+        "availableSubsidies": 508807,
+        "account": {
+          "vests": 3144.167277,
+          "delegatedVests": 0,
+          "receivedVests": 0,
+          "pixa": 2,
+          "pxs": 0,
+          "witnessesVotedFor": 0,
+          "proxy": "",
+          "created": "2026-11-26T00:11:30"
+        }
+      },
+      {
+        "owner": "alberto",
+        "id": 28,
+        "rank": 5,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 18300884567650,
+        "votesVests": 18300884.56765,
+        "votesPixa": 18300885.159282543,
+        "voteShare": 0.0624961928978736,
+        "voters": 20,
+        "votersTruncated": false,
+        "totalMissed": 0,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080959,
+        "blocksSinceConfirmed": 8,
+        "secondsSinceConfirmed": 24,
+        "shutdownRisk": false,
+        "lastAslot": 3083774,
+        "slotsSinceLast": 8,
+        "producedInWindow": 15,
+        "windowShare": 0.05,
+        "feed": {
+          "price": 129.298,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 129.298,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-14T14:49:06",
+          "ageSec": 514802.47,
+          "deviationPct": -90.64828021165737,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX82rW3wbXrX6C8pUFzTAUoZStXSmdBKA3eMrovdo1Bwiy5cbMu5",
+        "url": "https://pixagram.com/@alberto/my-witness",
+        "created": "2026-12-14T01:04:09",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616156509165211833636747654441"
+        },
+        "availableSubsidies": 659424,
+        "account": {
+          "vests": 1497.876878,
+          "delegatedVests": 0,
+          "receivedVests": 0,
+          "pixa": 31.998,
+          "pxs": 0,
+          "witnessesVotedFor": 6,
+          "proxy": "",
+          "created": "2026-11-26T19:59:18"
+        }
+      },
+      {
+        "owner": "whale",
+        "id": 13,
+        "rank": 6,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 17903808364246,
+        "votesVests": 17903808.364246,
+        "votesPixa": 17903808.943041828,
+        "voteShare": 0.061140206474848025,
+        "voters": 33,
+        "votersTruncated": false,
+        "totalMissed": 27,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080962,
+        "blocksSinceConfirmed": 5,
+        "secondsSinceConfirmed": 15,
+        "shutdownRisk": false,
+        "lastAslot": 3083777,
+        "slotsSinceLast": 5,
+        "producedInWindow": 15,
+        "windowShare": 0.05,
+        "feed": {
+          "price": 1538.578,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1538.578,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:46:45",
+          "ageSec": 143.47,
+          "deviationPct": 11.280532788663768,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX6fks3R5EmmsgHqeVURrk1AK5iVXu7iFe1RWfhtUM7WhjpTAqQB",
+        "url": "https://whaleapi.net",
+        "created": "2026-10-14T14:14:57",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616156921543511268114534897059"
+        },
+        "availableSubsidies": 8210766,
+        "account": {
+          "vests": 18301.5411,
+          "delegatedVests": 14999.999547,
+          "receivedVests": 100,
+          "pixa": 2,
+          "pxs": 0,
+          "witnessesVotedFor": 27,
+          "proxy": "",
+          "created": "2026-10-13T14:27:27"
+        }
+      },
+      {
+        "owner": "anti",
+        "id": 9,
+        "rank": 7,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 13776977367211,
+        "votesVests": 13776977.367211,
+        "votesPixa": 13776977.812594287,
+        "voteShare": 0.04704737806022995,
+        "voters": 29,
+        "votersTruncated": false,
+        "totalMissed": 67,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080935,
+        "blocksSinceConfirmed": 32,
+        "secondsSinceConfirmed": 96,
+        "shutdownRisk": false,
+        "lastAslot": 3083750,
+        "slotsSinceLast": 32,
+        "producedInWindow": 14,
+        "windowShare": 0.04666666666666667,
+        "feed": {
+          "price": 603.038,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 603.038,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-18T19:19:18",
+          "ageSec": 152990.47,
+          "deviationPct": -56.384148264299746,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX8i4C9aejiX361wSkPgs52w7VwcZ8mmX4meH4qSyEfTpLjg7Fow",
+        "url": "https://pixablocks.org/",
+        "created": "2026-10-12T18:19:03",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616162614747740075400105963588"
+        },
+        "availableSubsidies": 8262865,
+        "account": {
+          "vests": 37502.331036,
+          "delegatedVests": 24999.999245,
+          "receivedVests": 100,
+          "pixa": 1434.508,
+          "pxs": 0,
+          "witnessesVotedFor": 9,
+          "proxy": "",
+          "created": "2026-10-12T15:40:27"
+        }
+      },
+      {
+        "owner": "aliento",
+        "id": 22,
+        "rank": 8,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 13459540527415,
+        "votesVests": 13459540.527415,
+        "votesPixa": 13459540.962536162,
+        "voteShare": 0.045963354285343656,
+        "voters": 49,
+        "votersTruncated": false,
+        "totalMissed": 25,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080958,
+        "blocksSinceConfirmed": 9,
+        "secondsSinceConfirmed": 27,
+        "shutdownRisk": false,
+        "lastAslot": 3083773,
+        "slotsSinceLast": 9,
+        "producedInWindow": 15,
+        "windowShare": 0.05,
+        "feed": {
+          "price": 1219.417,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1219.417,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:36:45",
+          "ageSec": 743.47,
+          "deviationPct": -11.803383740340758,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX8QDasCdVxAsxp7aoNSWsdrsuk9yvXNtwLCKDQrGW2hynF9e7vS",
+        "url": "https://pixagram.com/@aliento",
+        "created": "2026-10-28T22:36:09",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616163197270089552586253541988"
+        },
+        "availableSubsidies": 6570686,
+        "account": {
+          "vests": 108797.227533,
+          "delegatedVests": 0,
+          "receivedVests": 109460.441231,
+          "pixa": 1050.804,
+          "pxs": 0,
+          "witnessesVotedFor": 13,
+          "proxy": "",
+          "created": "2026-10-19T00:43:24"
+        }
+      },
+      {
+        "owner": "uykodusan",
+        "id": 14,
+        "rank": 9,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 11482485567340,
+        "votesVests": 11482485.56734,
+        "votesPixa": 11482485.938546762,
+        "voteShare": 0.039211855050549506,
+        "voters": 7,
+        "votersTruncated": false,
+        "totalMissed": 146,
+        "missedSincePrev": 19,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080961,
+        "blocksSinceConfirmed": 6,
+        "secondsSinceConfirmed": 18,
+        "shutdownRisk": false,
+        "lastAslot": 3083776,
+        "slotsSinceLast": 6,
+        "producedInWindow": 15,
+        "windowShare": 0.05,
+        "feed": {
+          "price": 1163.701,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1163.701,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:17:54",
+          "ageSec": 1874.47,
+          "deviationPct": -15.833147694364005,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX8dqWgYHE6DGVRj4pzhg2No7aKuLZ8qwhGieikA1doZVapS3GX3",
+        "url": "https://pixagram.com/@uykodusan",
+        "created": "2026-10-14T20:53:51",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616167550303943312054160629762"
+        },
+        "availableSubsidies": 7703470,
+        "account": {
+          "vests": 18113.954991,
+          "delegatedVests": 0,
+          "receivedVests": 100,
+          "pixa": 2627.285,
+          "pxs": 0,
+          "witnessesVotedFor": 2,
+          "proxy": "",
+          "created": "2026-10-14T20:24:57"
+        }
+      },
+      {
+        "owner": "elmerlin",
+        "id": 15,
+        "rank": 10,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 11408312555311,
+        "votesVests": 11408312.555311,
+        "votesPixa": 11408312.924119892,
+        "voteShare": 0.03895855959641748,
+        "voters": 57,
+        "votersTruncated": false,
+        "totalMissed": 3,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080939,
+        "blocksSinceConfirmed": 28,
+        "secondsSinceConfirmed": 84,
+        "shutdownRisk": false,
+        "lastAslot": 3083754,
+        "slotsSinceLast": 28,
+        "producedInWindow": 13,
+        "windowShare": 0.043333333333333335,
+        "feed": {
+          "price": 1372.948,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1372.948,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:04:06",
+          "ageSec": 2702.47,
+          "deviationPct": -0.6989668829722284,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX7Xc7DV96LiVZYcC1T72iXbbGTGWe3Lnf86B55g23eba2fXz1QL",
+        "url": "https://pixtopia.net",
+        "created": "2026-10-15T05:50:48",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616167742980129318165916163300"
+        },
+        "availableSubsidies": 8131728,
+        "account": {
+          "vests": 902146.016382,
+          "delegatedVests": 1049.999981,
+          "receivedVests": 150099.996004,
+          "pixa": 210.904,
+          "pxs": 0,
+          "witnessesVotedFor": 9,
+          "proxy": "",
+          "created": "2026-10-15T04:29:27"
+        }
+      },
+      {
+        "owner": "waynebockts",
+        "id": 18,
+        "rank": 11,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 11361899398557,
+        "votesVests": 11361899.398557,
+        "votesPixa": 11361899.765865443,
+        "voteShare": 0.03880006203381198,
+        "voters": 23,
+        "votersTruncated": false,
+        "totalMissed": 6,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080964,
+        "blocksSinceConfirmed": 3,
+        "secondsSinceConfirmed": 9,
+        "shutdownRisk": false,
+        "lastAslot": 3083779,
+        "slotsSinceLast": 3,
+        "producedInWindow": 15,
+        "windowShare": 0.05,
+        "feed": {
+          "price": 1538.578,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1538.578,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:42:27",
+          "ageSec": 401.47,
+          "deviationPct": 11.280532788663768,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX57U2D3ycyEj5tr6L6LEvHckF3sLudK2pmfquQgpGjmnhDYgFru",
+        "url": "https://pixagram.com/@waynebockts",
+        "created": "2026-10-16T12:45:21",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616167864825266685308714241122"
+        },
+        "availableSubsidies": 8585160,
+        "account": {
+          "vests": 31050.470993,
+          "delegatedVests": 19999.999396,
+          "receivedVests": 100,
+          "pixa": 45.519,
+          "pxs": 0,
+          "witnessesVotedFor": 10,
+          "proxy": "",
+          "created": "2026-10-13T22:12:27"
+        }
+      },
+      {
+        "owner": "rex",
+        "id": 4,
+        "rank": 12,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 11106818329892,
+        "votesVests": 11106818.329892,
+        "votesPixa": 11106818.688954161,
+        "voteShare": 0.0379289786928426,
+        "voters": 34,
+        "votersTruncated": false,
+        "totalMissed": 28,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080955,
+        "blocksSinceConfirmed": 12,
+        "secondsSinceConfirmed": 36,
+        "shutdownRisk": false,
+        "lastAslot": 3083770,
+        "slotsSinceLast": 12,
+        "producedInWindow": 14,
+        "windowShare": 0.04666666666666667,
+        "feed": {
+          "price": 484.23,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 484.23,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:43:30",
+          "ageSec": 338.47,
+          "deviationPct": -64.977159174085,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX4zZaDhn9vwb8xxNDRkubQ42ZATr4yjAVQEhQCivLJgnRUr2zjw",
+        "url": "https://pixarex.net",
+        "created": "2026-09-04T14:05:18",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616168552648854002706694406169"
+        },
+        "availableSubsidies": 8140633,
+        "account": {
+          "vests": 8591936.237027,
+          "delegatedVests": 20499.999991,
+          "receivedVests": 112.049668,
+          "pixa": 0.001,
+          "pxs": 545.417,
+          "witnessesVotedFor": 10,
+          "proxy": "",
+          "created": "2026-09-04T12:31:03"
+        }
+      },
+      {
+        "owner": "merlion",
+        "id": 1,
+        "rank": 13,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 11067722901789,
+        "votesVests": 11067722.901789,
+        "votesPixa": 11067723.25958728,
+        "voteShare": 0.037795470642610476,
+        "voters": 25,
+        "votersTruncated": false,
+        "totalMissed": 684,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080941,
+        "blocksSinceConfirmed": 26,
+        "secondsSinceConfirmed": 78,
+        "shutdownRisk": false,
+        "lastAslot": 3083756,
+        "slotsSinceLast": 26,
+        "producedInWindow": 14,
+        "windowShare": 0.04666666666666667,
+        "feed": {
+          "price": 484.23,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 484.23,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:48:51",
+          "ageSec": 17.47,
+          "deviationPct": -64.977159174085,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX8acibsabr1S9x3fGedenNcV2R1sy4pje4ZB9NXz6tC32PM9dwC",
+        "url": "https://merlion.surf",
+        "created": "2026-09-04T12:43:00",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616168660871331640624779158709"
+        },
+        "availableSubsidies": 8323218,
+        "account": {
+          "vests": 59365.663392,
+          "delegatedVests": 0,
+          "receivedVests": 1000,
+          "pixa": 0,
+          "pxs": 13.246,
+          "witnessesVotedFor": 11,
+          "proxy": "",
+          "created": "2026-09-04T12:31:36"
+        }
+      },
+      {
+        "owner": "blockforge",
+        "id": 3,
+        "rank": 14,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 11051473544560,
+        "votesVests": 11051473.54456,
+        "votesPixa": 11051473.90183297,
+        "voteShare": 0.03773998026671656,
+        "voters": 27,
+        "votersTruncated": false,
+        "totalMissed": 252,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080951,
+        "blocksSinceConfirmed": 16,
+        "secondsSinceConfirmed": 48,
+        "shutdownRisk": false,
+        "lastAslot": 3083766,
+        "slotsSinceLast": 16,
+        "producedInWindow": 14,
+        "windowShare": 0.04666666666666667,
+        "feed": {
+          "price": 1558.767,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1558.767,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:47:12",
+          "ageSec": 116.47,
+          "deviationPct": 12.740739990684297,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX658BQQbHk6y8BoVvfkLbK7E4PMCms2uddZKEyWWVEfaAxAYQ5C",
+        "url": "https://blockforge.lol",
+        "created": "2026-09-04T12:51:27",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616168706077444574217240443208"
+        },
+        "availableSubsidies": 7653819,
+        "account": {
+          "vests": 27074.099782,
+          "delegatedVests": 0,
+          "receivedVests": 100,
+          "pixa": 20584.395,
+          "pxs": 203.884,
+          "witnessesVotedFor": 0,
+          "proxy": "",
+          "created": "2026-09-04T12:05:57"
+        }
+      },
+      {
+        "owner": "chainguard",
+        "id": 7,
+        "rank": 15,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 11047060806325,
+        "votesVests": 11047060.806325,
+        "votesPixa": 11047061.163455315,
+        "voteShare": 0.03772491108582954,
+        "voters": 22,
+        "votersTruncated": false,
+        "totalMissed": 19,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080953,
+        "blocksSinceConfirmed": 14,
+        "secondsSinceConfirmed": 42,
+        "shutdownRisk": false,
+        "lastAslot": 3083768,
+        "slotsSinceLast": 14,
+        "producedInWindow": 14,
+        "windowShare": 0.04666666666666667,
+        "feed": {
+          "price": 533.584,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 533.584,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:17:33",
+          "ageSec": 1895.47,
+          "deviationPct": -61.40753877443564,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX4xUyVYosxiYRscrXPxM42sUsVFobziw8e5bADwQXFEBCJNtwuc",
+        "url": "https://pixagram.com/@chainguard",
+        "created": "2026-09-06T05:11:15",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616168718376752589771747942994"
+        },
+        "availableSubsidies": 8345667,
+        "account": {
+          "vests": 54441.635236,
+          "delegatedVests": 0,
+          "receivedVests": 100,
+          "pixa": 0,
+          "pxs": 0,
+          "witnessesVotedFor": 0,
+          "proxy": "",
+          "created": "2026-09-04T12:06:06"
+        }
+      },
+      {
+        "owner": "boitata",
+        "id": 5,
+        "rank": 16,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 10990763561931,
+        "votesVests": 10990763.561931,
+        "votesPixa": 10990763.917241331,
+        "voteShare": 0.03753266008111661,
+        "voters": 21,
+        "votersTruncated": false,
+        "totalMissed": 618,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080954,
+        "blocksSinceConfirmed": 13,
+        "secondsSinceConfirmed": 39,
+        "shutdownRisk": false,
+        "lastAslot": 3083769,
+        "slotsSinceLast": 13,
+        "producedInWindow": 14,
+        "windowShare": 0.04666666666666667,
+        "feed": {
+          "price": 868.061,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 868.061,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:07:48",
+          "ageSec": 2480.47,
+          "deviationPct": -37.21586388661461,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX7zkqpZw3bQX4rejKistThQNQv3LhCiAxKKKrB2tzboZFd3rxw5",
+        "url": "https://boitata.quest",
+        "created": "2026-09-05T10:57:18",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616168876156760326457071196250"
+        },
+        "availableSubsidies": 8045911,
+        "account": {
+          "vests": 55451.794186,
+          "delegatedVests": 0,
+          "receivedVests": 100,
+          "pixa": 0,
+          "pxs": 0,
+          "witnessesVotedFor": 0,
+          "proxy": "",
+          "created": "2026-09-05T10:02:45"
+        }
+      },
+      {
+        "owner": "nodeprime",
+        "id": 6,
+        "rank": 17,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": true,
+        "votes": 10981704181758,
+        "votesVests": 10981704.181758,
+        "votesPixa": 10981704.53677546,
+        "voteShare": 0.03750172295516873,
+        "voters": 24,
+        "votersTruncated": false,
+        "totalMissed": 93,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080967,
+        "blocksSinceConfirmed": 0,
+        "secondsSinceConfirmed": 0,
+        "shutdownRisk": false,
+        "lastAslot": 3083782,
+        "slotsSinceLast": 0,
+        "producedInWindow": 14,
+        "windowShare": 0.04666666666666667,
+        "feed": {
+          "price": 1139.058,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1139.058,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:43:12",
+          "ageSec": 356.47,
+          "deviationPct": -17.61549878056896,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX5BgiXYPHG4syCumdLFeNDDsjzoYhVVLn7uRydnYroFqNXVWLVu",
+        "url": "https://pixa-dubai.xyz",
+        "created": "2026-09-05T17:11:06",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616168901697903054735951235323"
+        },
+        "availableSubsidies": 8454167,
+        "account": {
+          "vests": 25958.570473,
+          "delegatedVests": 0,
+          "receivedVests": 100,
+          "pixa": 18926.336,
+          "pxs": 187.086,
+          "witnessesVotedFor": 0,
+          "proxy": "",
+          "created": "2026-09-04T12:06:00"
+        }
+      },
+      {
+        "owner": "top.witness",
+        "id": 8,
+        "rank": 18,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 10528676295450,
+        "votesVests": 10528676.29545,
+        "votesPixa": 10528676.635821937,
+        "voteShare": 0.035954665594844844,
+        "voters": 34,
+        "votersTruncated": false,
+        "totalMissed": 13,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080957,
+        "blocksSinceConfirmed": 10,
+        "secondsSinceConfirmed": 30,
+        "shutdownRisk": false,
+        "lastAslot": 3083772,
+        "slotsSinceLast": 10,
+        "producedInWindow": 15,
+        "windowShare": 0.05,
+        "feed": {
+          "price": 1558.767,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1558.767,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:38:06",
+          "ageSec": 662.47,
+          "deviationPct": 12.740739990684297,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX8ZMVZiEhRX3yacJQ5PrwhsAxCx5fXDzVV9zMWDoQfhEmbnBCS6",
+        "url": "https://pixagram.com",
+        "created": "2026-09-24T10:23:39",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616170234976374933589882805575"
+        },
+        "availableSubsidies": 8268628,
+        "account": {
+          "vests": 72828.692703,
+          "delegatedVests": 0,
+          "receivedVests": 100,
+          "pixa": 13085.676,
+          "pxs": 0,
+          "witnessesVotedFor": 0,
+          "proxy": "",
+          "created": "2026-09-24T10:15:09"
+        }
+      },
+      {
+        "owner": "lukas123654",
+        "id": 16,
+        "rank": 19,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 8833137575886,
+        "votesVests": 8833137.575886,
+        "votesPixa": 8833137.861444417,
+        "voteShare": 0.03016452389475476,
+        "voters": 12,
+        "votersTruncated": false,
+        "totalMissed": 6,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080960,
+        "blocksSinceConfirmed": 7,
+        "secondsSinceConfirmed": 21,
+        "shutdownRisk": false,
+        "lastAslot": 3083775,
+        "slotsSinceLast": 7,
+        "producedInWindow": 15,
+        "windowShare": 0.05,
+        "feed": {
+          "price": 1199.474,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1199.474,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:01:21",
+          "ageSec": 2867.47,
+          "deviationPct": -13.245798532053833,
+          "stale": false
+        },
+        "version": {
+          "running": "1.30.1",
+          "behind": true
+        },
+        "hfVote": {
+          "version": "0.0.0",
+          "time": "2026-09-04T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX5ZjNEYoDqzErJBWhNsA9DW7NxLb3G3FBZymQagdASVkJaxJA5Y",
+        "url": "https://pixagram.com/@lukas123654",
+        "created": "2026-10-15T08:05:57",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616176438784949696158020791562"
+        },
+        "availableSubsidies": 8449510,
+        "account": {
+          "vests": 12820.821675,
+          "delegatedVests": 0,
+          "receivedVests": 100,
+          "pixa": 1,
+          "pxs": 0,
+          "witnessesVotedFor": 15,
+          "proxy": "",
+          "created": "2026-10-15T07:41:09"
+        }
+      },
+      {
+        "owner": "cleesan",
+        "id": 11,
+        "rank": 20,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 8378989171371,
+        "votesVests": 8378989.171371,
+        "votesPixa": 8378989.442247669,
+        "voteShare": 0.028613640046058066,
+        "voters": 13,
+        "votersTruncated": false,
+        "totalMissed": 0,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080956,
+        "blocksSinceConfirmed": 11,
+        "secondsSinceConfirmed": 33,
+        "shutdownRisk": false,
+        "lastAslot": 3083771,
+        "slotsSinceLast": 11,
+        "producedInWindow": 15,
+        "windowShare": 0.05,
+        "feed": {
+          "price": 1558.767,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1558.767,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:14:30",
+          "ageSec": 2078.47,
+          "deviationPct": 12.740739990684297,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX6PmJxypKpStX9P67kB9ETHWMKChnh1dwochoUzzEuyVM2k4vWm",
+        "url": "https://cleesan.wtf",
+        "created": "2026-10-13T21:38:09",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616178526785525082734649357437"
+        },
+        "availableSubsidies": 8059058,
+        "account": {
+          "vests": 12097.606529,
+          "delegatedVests": 0,
+          "receivedVests": 100,
+          "pixa": 859.122,
+          "pxs": 0,
+          "witnessesVotedFor": 0,
+          "proxy": "",
+          "created": "2026-10-13T21:37:00"
+        }
+      },
+      {
+        "owner": "arm.witness",
+        "id": 19,
+        "rank": 21,
+        "status": "standby",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 8348879333660,
+        "votesVests": 8348879.33366,
+        "votesPixa": 8348879.603563276,
+        "voteShare": 0.02851081713502585,
+        "voters": 11,
+        "votersTruncated": false,
+        "totalMissed": 10,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080944,
+        "blocksSinceConfirmed": 23,
+        "secondsSinceConfirmed": 69,
+        "shutdownRisk": false,
+        "lastAslot": 3083759,
+        "slotsSinceLast": 23,
+        "producedInWindow": 5,
+        "windowShare": 0.016666666666666666,
+        "feed": {
+          "price": 1558.767,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1558.767,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:40:54",
+          "ageSec": 494.47,
+          "deviationPct": 12.740739990684297,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX8Va35Ak6qhFxr5TnuGxfy51UxFpzWL9P5kQRVdpRrp9DuPffxA",
+        "url": "https://pixagram.com/@arm.witness",
+        "created": "2026-10-17T20:27:51",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "0",
+          "scheduledTime": "7616178673248565809616091114523"
+        },
+        "availableSubsidies": 8355956,
+        "account": {
+          "vests": 12651.814257,
+          "delegatedVests": 0,
+          "receivedVests": 0,
+          "pixa": 0,
+          "pxs": 0,
+          "witnessesVotedFor": 0,
+          "proxy": "",
+          "created": "2026-10-17T20:22:00"
+        }
+      },
+      {
+        "owner": "thorkellnft",
+        "id": 23,
+        "rank": 22,
+        "status": "active",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 8194496880964,
+        "votesVests": 8194496.880964,
+        "votesPixa": 8194497.145876387,
+        "voteShare": 0.027983612260962486,
+        "voters": 17,
+        "votersTruncated": false,
+        "totalMissed": 80,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080921,
+        "blocksSinceConfirmed": 46,
+        "secondsSinceConfirmed": 138,
+        "shutdownRisk": false,
+        "lastAslot": 3083736,
+        "slotsSinceLast": 46,
+        "producedInWindow": 4,
+        "windowShare": 0.013333333333333334,
+        "feed": {
+          "price": 1585.82,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1585.82,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-18T19:02:00",
+          "ageSec": 154028.47,
+          "deviationPct": 14.697398836405284,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX691NyPf2ck8SQbsYnaHAt7DSLmvXwdMkeHqMTQ49ZC68T5TnK3",
+        "url": "https://pixa.drachir.work",
+        "created": "2026-11-27T00:43:00",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "163731330649508616103724603376497430453",
+          "scheduledTime": "7616159460472458566731164213160"
+        },
+        "availableSubsidies": 1127736,
+        "account": {
+          "vests": 102916.007111,
+          "delegatedVests": 0,
+          "receivedVests": 0,
+          "pixa": 12279.087,
+          "pxs": 0.248,
+          "witnessesVotedFor": 21,
+          "proxy": "",
+          "created": "2026-11-26T23:59:12"
+        }
+      },
+      {
+        "owner": "initminer",
+        "id": 0,
+        "rank": 23,
+        "status": "disabled",
+        "disabled": true,
+        "isCurrentProducer": false,
+        "votes": 2087214006486,
+        "votesVests": 2087214.006486,
+        "votesPixa": 2087214.0739616307,
+        "voteShare": 0.007127684385216725,
+        "voters": 1,
+        "votersTruncated": false,
+        "totalMissed": 29,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 970717,
+        "blocksSinceConfirmed": 2110250,
+        "secondsSinceConfirmed": 6330750,
+        "shutdownRisk": false,
+        "lastAslot": 971787,
+        "slotsSinceLast": 2111995,
+        "producedInWindow": 0,
+        "windowShare": 0,
+        "feed": {
+          "price": 51.833,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 51.833,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-10-08T05:38:54",
+          "ageSec": 6336614.47,
+          "deviationPct": -96.25108128672396,
+          "stale": true
+        },
+        "version": {
+          "running": "1.30.0",
+          "behind": true
+        },
+        "hfVote": {
+          "version": "1.30.0",
+          "time": "2026-10-07T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX1111111111111111111111111111111114T1Anm",
+        "url": "https://pixagram.com/witness-status/",
+        "created": null,
+        "virtual": {
+          "lastUpdate": "7615993357458604075569082386220",
+          "position": "0",
+          "scheduledTime": "7616156389311525410340487079723"
+        },
+        "availableSubsidies": 9384019,
+        "account": {
+          "vests": 14004.767459,
+          "delegatedVests": 0,
+          "receivedVests": 0,
+          "pixa": 0,
+          "pxs": 0,
+          "witnessesVotedFor": 0,
+          "proxy": "",
+          "created": "2026-09-04T12:00:00"
+        }
+      },
+      {
+        "owner": "matus",
+        "id": 2,
+        "rank": 24,
+        "status": "standby",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 1986236082652,
+        "votesVests": 1986236.082652,
+        "votesPixa": 1986236.1468632077,
+        "voteShare": 0.006782852102218134,
+        "voters": 30,
+        "votersTruncated": false,
+        "totalMissed": 245,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080744,
+        "blocksSinceConfirmed": 223,
+        "secondsSinceConfirmed": 669,
+        "shutdownRisk": false,
+        "lastAslot": 3083559,
+        "slotsSinceLast": 223,
+        "producedInWindow": 1,
+        "windowShare": 0.0033333333333333335,
+        "feed": {
+          "price": 1558.767,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1558.767,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:16:42",
+          "ageSec": 1946.47,
+          "deviationPct": 12.740739990684297,
+          "stale": false
+        },
+        "version": {
+          "running": "1.31.1",
+          "behind": false
+        },
+        "hfVote": {
+          "version": "1.31.0",
+          "time": "2026-12-21T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX6Ee3LPfGKktEa7bhVEuVbRY7Mg9HLQQVjLHwkodPhyMr9m3PSb",
+        "url": "https://pixagram.com/witness-status/",
+        "created": "2026-09-04T12:45:39",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "322259078330581951648996643164637295855",
+          "scheduledTime": "7616146989490940280993406833120"
+        },
+        "availableSubsidies": 8391404,
+        "account": {
+          "vests": 1035999.279049,
+          "delegatedVests": 500050,
+          "receivedVests": 1000,
+          "pixa": 744925.385,
+          "pxs": 16624.13,
+          "witnessesVotedFor": 19,
+          "proxy": "",
+          "created": "2026-09-04T12:05:54"
+        }
+      },
+      {
+        "owner": "larry",
+        "id": 21,
+        "rank": 25,
+        "status": "disabled",
+        "disabled": true,
+        "isCurrentProducer": false,
+        "votes": 1523831607543,
+        "votesVests": 1523831.607543,
+        "votesPixa": 1523831.656805557,
+        "voteShare": 0.0052037743714982085,
+        "voters": 7,
+        "votersTruncated": false,
+        "totalMissed": 2,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 2908261,
+        "blocksSinceConfirmed": 172706,
+        "secondsSinceConfirmed": 518118,
+        "shutdownRisk": false,
+        "lastAslot": 2909799,
+        "slotsSinceLast": 173983,
+        "producedInWindow": 0,
+        "windowShare": 0,
+        "feed": {
+          "price": 2173.578,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 2173.578,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-14T12:10:33",
+          "ageSec": 524315.47,
+          "deviationPct": 57.20809598065111,
+          "stale": false
+        },
+        "version": {
+          "running": "1.30.1",
+          "behind": true
+        },
+        "hfVote": {
+          "version": "0.0.0",
+          "time": "2026-09-04T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX1111111111111111111111111111111114T1Anm",
+        "url": "https://pixagram.com/@larry",
+        "created": "2026-10-27T20:09:18",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "93725347075350232490604362440929598702",
+          "scheduledTime": "7616299716098505197501565047403"
+        },
+        "availableSubsidies": 4786513,
+        "account": {
+          "vests": 10234.071138,
+          "delegatedVests": 0,
+          "receivedVests": 100,
+          "pixa": 0,
+          "pxs": 0,
+          "witnessesVotedFor": 0,
+          "proxy": "",
+          "created": "2026-10-27T20:02:45"
+        }
+      },
+      {
+        "owner": "majso",
+        "id": 20,
+        "rank": 26,
+        "status": "disabled",
+        "disabled": true,
+        "isCurrentProducer": false,
+        "votes": 1523831607543,
+        "votesVests": 1523831.607543,
+        "votesPixa": 1523831.656805557,
+        "voteShare": 0.0052037743714982085,
+        "voters": 7,
+        "votersTruncated": false,
+        "totalMissed": 8,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 2908236,
+        "blocksSinceConfirmed": 172731,
+        "secondsSinceConfirmed": 518193,
+        "shutdownRisk": false,
+        "lastAslot": 2909774,
+        "slotsSinceLast": 174008,
+        "producedInWindow": 0,
+        "windowShare": 0,
+        "feed": {
+          "price": 2473.833,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 2473.833,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-14T12:46:18",
+          "ageSec": 522170.47,
+          "deviationPct": 78.92460068334427,
+          "stale": false
+        },
+        "version": {
+          "running": "1.30.1",
+          "behind": true
+        },
+        "hfVote": {
+          "version": "0.0.0",
+          "time": "2026-09-04T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX1111111111111111111111111111111114T1Anm",
+        "url": "https://pixagram.com/@majso",
+        "created": "2026-10-21T19:06:51",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "93725347075350232490604362440929598702",
+          "scheduledTime": "7616299716098505197501565047403"
+        },
+        "availableSubsidies": 8326473,
+        "account": {
+          "vests": 10745.384419,
+          "delegatedVests": 0,
+          "receivedVests": 100,
+          "pixa": 0,
+          "pxs": 0,
+          "witnessesVotedFor": 0,
+          "proxy": "",
+          "created": "2026-10-21T19:03:21"
+        }
+      },
+      {
+        "owner": "juraj04",
+        "id": 12,
+        "rank": 27,
+        "status": "standby",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 1128884351931,
+        "votesVests": 1128884.351931,
+        "votesPixa": 1128884.3884256685,
+        "voteShare": 0.003855058150707203,
+        "voters": 12,
+        "votersTruncated": false,
+        "totalMissed": 61,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080818,
+        "blocksSinceConfirmed": 149,
+        "secondsSinceConfirmed": 447,
+        "shutdownRisk": false,
+        "lastAslot": 3083633,
+        "slotsSinceLast": 149,
+        "producedInWindow": 1,
+        "windowShare": 0.0033333333333333335,
+        "feed": {
+          "price": 1562.591,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1562.591,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T12:54:15",
+          "ageSec": 3293.47,
+          "deviationPct": 13.017317946032566,
+          "stale": false
+        },
+        "version": {
+          "running": "1.30.1",
+          "behind": true
+        },
+        "hfVote": {
+          "version": "0.0.0",
+          "time": "2026-09-04T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX7mUA8Snf5ceuMHBJpw4PkniX84Rdkop1faaQ6Zj89fpBcTHt8T",
+        "url": "https://pixagram.com/@juraj04",
+        "created": "2026-10-14T08:36:21",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "126657237403240534129643976892020096514",
+          "scheduledTime": "7616327151018474912245253843395"
+        },
+        "availableSubsidies": 8313212,
+        "account": {
+          "vests": 10214.209639,
+          "delegatedVests": 0,
+          "receivedVests": 100,
+          "pixa": 1700.461,
+          "pxs": 0,
+          "witnessesVotedFor": 7,
+          "proxy": "",
+          "created": "2026-10-14T08:28:09"
+        }
+      },
+      {
+        "owner": "stormwind",
+        "id": 10,
+        "rank": 28,
+        "status": "standby",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 1126072496749,
+        "votesVests": 1126072.496749,
+        "votesPixa": 1126072.5331527668,
+        "voteShare": 0.003845455869287113,
+        "voters": 10,
+        "votersTruncated": false,
+        "totalMissed": 17,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080856,
+        "blocksSinceConfirmed": 111,
+        "secondsSinceConfirmed": 333,
+        "shutdownRisk": false,
+        "lastAslot": 3083671,
+        "slotsSinceLast": 111,
+        "producedInWindow": 1,
+        "windowShare": 0.0033333333333333335,
+        "feed": {
+          "price": 1562.591,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1562.591,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T12:53:09",
+          "ageSec": 3359.47,
+          "deviationPct": 13.017317946032566,
+          "stale": false
+        },
+        "version": {
+          "running": "1.30.1",
+          "behind": true
+        },
+        "hfVote": {
+          "version": "0.0.0",
+          "time": "2026-09-04T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX5vTsMmAe5tiv7wr77TXf9nzv1CaQZhcXqq14zGP9ZLkMsqsjH3",
+        "url": "https://pixagram.com/@stormwind",
+        "created": "2026-10-13T14:36:06",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "94222915364188990497763743750343249012",
+          "scheduledTime": "7616356426598236516149401820213"
+        },
+        "availableSubsidies": 8850748,
+        "account": {
+          "vests": 10457.655569,
+          "delegatedVests": 0,
+          "receivedVests": 100,
+          "pixa": 1867.383,
+          "pxs": 0,
+          "witnessesVotedFor": 7,
+          "proxy": "",
+          "created": "2026-10-13T11:47:57"
+        }
+      },
+      {
+        "owner": "katka7",
+        "id": 17,
+        "rank": 29,
+        "status": "standby",
+        "disabled": false,
+        "isCurrentProducer": false,
+        "votes": 1105955370288,
+        "votesVests": 1105955.370288,
+        "votesPixa": 1105955.4060414187,
+        "voteShare": 0.0037767573421088165,
+        "voters": 8,
+        "votersTruncated": false,
+        "totalMissed": 5,
+        "missedSincePrev": 0,
+        "missedSinceLoad": null,
+        "missed1h": null,
+        "missed24h": null,
+        "lastConfirmedBlock": 3080900,
+        "blocksSinceConfirmed": 67,
+        "secondsSinceConfirmed": 201,
+        "shutdownRisk": false,
+        "lastAslot": 3083715,
+        "slotsSinceLast": 67,
+        "producedInWindow": 1,
+        "windowShare": 0.0033333333333333335,
+        "feed": {
+          "price": 1562.591,
+          "base": {
+            "amount": 1,
+            "symbol": "PXS"
+          },
+          "quote": {
+            "amount": 1562.591,
+            "symbol": "PIXA"
+          },
+          "updatedAt": "2026-12-20T13:00:27",
+          "ageSec": 2921.47,
+          "deviationPct": 13.017317946032566,
+          "stale": false
+        },
+        "version": {
+          "running": "1.30.1",
+          "behind": true
+        },
+        "hfVote": {
+          "version": "0.0.0",
+          "time": "2026-09-04T12:00:00"
+        },
+        "props": {
+          "accountCreationFee": 20,
+          "maxBlockSize": 2097152,
+          "pxsInterestRate": 0,
+          "subsidyBudget": 797,
+          "subsidyDecay": 347321,
+          "maxBlockSizeDiffers": false
+        },
+        "signingKey": "PIX61oAsXhBY7fA2BjPEDnJSy7HrSLvHGj3vUP6vGsAGLcbDDN8ta",
+        "url": "https://pixagram.com/@katka7",
+        "created": "2026-10-15T11:08:45",
+        "virtual": {
+          "lastUpdate": "7616137915399120197377658751386",
+          "position": "76813705270755793644821616654060881322",
+          "scheduledTime": "7616376142608579232787274685306"
+        },
+        "availableSubsidies": 8688023,
+        "account": {
+          "vests": 20146.529198,
+          "delegatedVests": 0,
+          "receivedVests": 100,
+          "pixa": 0,
+          "pxs": 0,
+          "witnessesVotedFor": 15,
+          "proxy": "",
+          "created": "2026-10-15T11:03:42"
+        }
+      }
+    ],
+    "blocks": {
+      "window": [
+        {
+          "num": 3080668,
+          "id": "002f01dc9231cc36014710d3afba90c501147cdb",
+          "timestamp": "2026-12-20T13:34:09",
+          "witness": "alebrijes",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080669,
+          "id": "002f01ddc0cf80b83dc426c28628d2ff90f2d0e1",
+          "timestamp": "2026-12-20T13:34:12",
+          "witness": "top.witness",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080670,
+          "id": "002f01de44e055a271026d584b34775e588c9e87",
+          "timestamp": "2026-12-20T13:34:15",
+          "witness": "lukas123654",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080671,
+          "id": "002f01df91e21d5abad4ad22e7a10067c3b6dd00",
+          "timestamp": "2026-12-20T13:34:18",
+          "witness": "whale",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080672,
+          "id": "002f01e0027810f992c5b2b323bdf2f0b4aa4e87",
+          "timestamp": "2026-12-20T13:34:21",
+          "witness": "alberto",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080673,
+          "id": "002f01e1565bc2c6fbf81ed2a2beb73022d58670",
+          "timestamp": "2026-12-20T13:34:24",
+          "witness": "anti",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080674,
+          "id": "002f01e203668df4d229758a923cd7d2086a09e2",
+          "timestamp": "2026-12-20T13:34:27",
+          "witness": "waynebockts",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080675,
+          "id": "002f01e3d5d3abf094ce51446764370387b4be34",
+          "timestamp": "2026-12-20T13:34:30",
+          "witness": "cleesan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080676,
+          "id": "002f01e42e5b978287c2975a09608e0be877f48f",
+          "timestamp": "2026-12-20T13:34:33",
+          "witness": "blockforge",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080677,
+          "id": "002f01e56ef48aaa4b6bb301e05257c677c27d23",
+          "timestamp": "2026-12-20T13:34:36",
+          "witness": "merlion",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080678,
+          "id": "002f01e6e4b529af8ede18f453ecea79790cabcc",
+          "timestamp": "2026-12-20T13:34:39",
+          "witness": "uykodusan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080679,
+          "id": "002f01e72c9ff4bc205b4cfb6c7074fa162a4769",
+          "timestamp": "2026-12-20T13:34:42",
+          "witness": "aliento",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080680,
+          "id": "002f01e84382290c036fe3e38ea39c5cfaad8e89",
+          "timestamp": "2026-12-20T13:34:45",
+          "witness": "waynebockts",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080681,
+          "id": "002f01e9f39d360f4e3f2dffb2360580e9f79a6e",
+          "timestamp": "2026-12-20T13:34:48",
+          "witness": "merlion",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080682,
+          "id": "002f01ea0a5c030acba02d2d7edbe5e3ff097e5f",
+          "timestamp": "2026-12-20T13:34:51",
+          "witness": "uykodusan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080683,
+          "id": "002f01ebb7014c6925271c11a8f85566b1ea8afb",
+          "timestamp": "2026-12-20T13:34:54",
+          "witness": "whale",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080684,
+          "id": "002f01ecccbaba23392aa7f8a92cf67c28db1eb2",
+          "timestamp": "2026-12-20T13:34:57",
+          "witness": "blockforge",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080685,
+          "id": "002f01ed6e165a2826419a4d42a3ad9cb4c0ef75",
+          "timestamp": "2026-12-20T13:35:00",
+          "witness": "elmerlin",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080686,
+          "id": "002f01ee471f81429b6a8fe276a37f7f4c1c45b8",
+          "timestamp": "2026-12-20T13:35:03",
+          "witness": "anti",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080687,
+          "id": "002f01ef855578f740acc8933968eff2507a4626",
+          "timestamp": "2026-12-20T13:35:06",
+          "witness": "alebrijes",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080688,
+          "id": "002f01f04131d4e0398460990199f7d9af94185e",
+          "timestamp": "2026-12-20T13:35:09",
+          "witness": "greenmaster",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080689,
+          "id": "002f01f1ca70aecfe95e5675c715ab0609f899b6",
+          "timestamp": "2026-12-20T13:35:12",
+          "witness": "chainguard",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080690,
+          "id": "002f01f2a50307bce764982c9ab91c35321d4913",
+          "timestamp": "2026-12-20T13:35:15",
+          "witness": "top.witness",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080691,
+          "id": "002f01f36c3ab3a197b6c613cf031313c7a3c461",
+          "timestamp": "2026-12-20T13:35:18",
+          "witness": "alberto",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080692,
+          "id": "002f01f4065bfb9a7bf3025e7f8f292914aee22b",
+          "timestamp": "2026-12-20T13:35:21",
+          "witness": "aliento",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080693,
+          "id": "002f01f563dfa847713d7a21af91321b5b7df661",
+          "timestamp": "2026-12-20T13:35:24",
+          "witness": "boitata",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080694,
+          "id": "002f01f658837ab3e53140b7626912381f85e568",
+          "timestamp": "2026-12-20T13:35:27",
+          "witness": "nodeprime",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080695,
+          "id": "002f01f7bc44ad6585ea730acb18e67059dea340",
+          "timestamp": "2026-12-20T13:35:30",
+          "witness": "arm.witness",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080696,
+          "id": "002f01f895bc1edeb89e93da19e4e62a9783a67e",
+          "timestamp": "2026-12-20T13:35:33",
+          "witness": "rex",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080697,
+          "id": "002f01f9eb129ca2944cb6b1ec890e08bf653e10",
+          "timestamp": "2026-12-20T13:35:36",
+          "witness": "soyilaz",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080698,
+          "id": "002f01fac77018b8f382c7f28f864237187dbb49",
+          "timestamp": "2026-12-20T13:35:39",
+          "witness": "cryptobull",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080699,
+          "id": "002f01fbff3142e20092ba72c4e1728db4fc27d4",
+          "timestamp": "2026-12-20T13:35:42",
+          "witness": "lukas123654",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080700,
+          "id": "002f01fc6466b03ab85a23bf459f420812c369d0",
+          "timestamp": "2026-12-20T13:35:45",
+          "witness": "cleesan",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080701,
+          "id": "002f01fd0481aec204e32640281cb2bf46c01152",
+          "timestamp": "2026-12-20T13:35:48",
+          "witness": "blockforge",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080702,
+          "id": "002f01fefa3e27fc4230a1b59a22cbf63ab31004",
+          "timestamp": "2026-12-20T13:35:51",
+          "witness": "top.witness",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080703,
+          "id": "002f01ff90295c39de307b07e07471ea6d92d5ae",
+          "timestamp": "2026-12-20T13:35:54",
+          "witness": "rex",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080704,
+          "id": "002f0200930f96e1ed287563fd5f47ed5602adba",
+          "timestamp": "2026-12-20T13:35:57",
+          "witness": "whale",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080705,
+          "id": "002f0201b6a4108bee5b0ae7b1aa75f8ee86da4b",
+          "timestamp": "2026-12-20T13:36:00",
+          "witness": "cryptobull",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080706,
+          "id": "002f020261251f5f796ea2f843e35fd6f7590534",
+          "timestamp": "2026-12-20T13:36:03",
+          "witness": "greenmaster",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080707,
+          "id": "002f0203fb8b7b1aa3d029e5b937f0d438426f92",
+          "timestamp": "2026-12-20T13:36:06",
+          "witness": "uykodusan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080708,
+          "id": "002f02047acc68dffe8e15ba29efbc55bd764dbe",
+          "timestamp": "2026-12-20T13:36:09",
+          "witness": "nodeprime",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080709,
+          "id": "002f0205de6e69afb53e2b370b882063e81308c6",
+          "timestamp": "2026-12-20T13:36:12",
+          "witness": "waynebockts",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080710,
+          "id": "002f0206a8df1d873ec2baeddde1ed719eeab1be",
+          "timestamp": "2026-12-20T13:36:15",
+          "witness": "alberto",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080711,
+          "id": "002f0207d725a2149f0a237559d70ddfda42881d",
+          "timestamp": "2026-12-20T13:36:18",
+          "witness": "cleesan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080712,
+          "id": "002f020831dff87bede47f50ab43b1f2bc431952",
+          "timestamp": "2026-12-20T13:36:21",
+          "witness": "soyilaz",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080713,
+          "id": "002f02092c3e28d5a16f0edad790a9f8859e03e9",
+          "timestamp": "2026-12-20T13:36:24",
+          "witness": "lukas123654",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080714,
+          "id": "002f020ac49fe7bced00f0b86bb0c0413f8c1d16",
+          "timestamp": "2026-12-20T13:36:27",
+          "witness": "merlion",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080715,
+          "id": "002f020b69b26c07ad63f659b950ce71faef91b1",
+          "timestamp": "2026-12-20T13:36:30",
+          "witness": "boitata",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080716,
+          "id": "002f020caf788ef3bd6ec4dbb30790ffc732d2de",
+          "timestamp": "2026-12-20T13:36:33",
+          "witness": "aliento",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080717,
+          "id": "002f020d10317f571c0024da9f5362b59eb5a068",
+          "timestamp": "2026-12-20T13:36:36",
+          "witness": "thorkellnft",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080718,
+          "id": "002f020e5492dada065d1b43809421288724083f",
+          "timestamp": "2026-12-20T13:36:39",
+          "witness": "chainguard",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080719,
+          "id": "002f020f92d5247cc515724508f1094a04f929b6",
+          "timestamp": "2026-12-20T13:36:42",
+          "witness": "elmerlin",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080720,
+          "id": "002f02104b86b5f37996603419b8d0bbc4b683a5",
+          "timestamp": "2026-12-20T13:36:45",
+          "witness": "alebrijes",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080721,
+          "id": "002f0211b1374e742e2999e9a384f77a8a0b2a3a",
+          "timestamp": "2026-12-20T13:36:48",
+          "witness": "anti",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080722,
+          "id": "002f0212bb0c8c80b01ef4b804576c30f85203fd",
+          "timestamp": "2026-12-20T13:36:51",
+          "witness": "greenmaster",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080723,
+          "id": "002f021390966dacefdbe909832ddf4af6b50cbf",
+          "timestamp": "2026-12-20T13:36:54",
+          "witness": "cleesan",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080724,
+          "id": "002f0214439372460a7b3b56f6dd5b1e8a222d3d",
+          "timestamp": "2026-12-20T13:36:57",
+          "witness": "whale",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080725,
+          "id": "002f0215cd9b91dc69676b2af1ee0d0d46b34781",
+          "timestamp": "2026-12-20T13:37:00",
+          "witness": "lukas123654",
+          "txCount": 5,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080726,
+          "id": "002f021637869e81dc39d8c38f16f2406b49404e",
+          "timestamp": "2026-12-20T13:37:03",
+          "witness": "alebrijes",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080727,
+          "id": "002f021783110b47eb33d24dc765be17dd9f2094",
+          "timestamp": "2026-12-20T13:37:06",
+          "witness": "chainguard",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080728,
+          "id": "002f0218f11bd7060400177ceed53b6ec0c3569d",
+          "timestamp": "2026-12-20T13:37:09",
+          "witness": "aliento",
+          "txCount": 5,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080729,
+          "id": "002f021968cde7d623f9da6f3ffb296dac49f491",
+          "timestamp": "2026-12-20T13:37:12",
+          "witness": "arm.witness",
+          "txCount": 5,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080730,
+          "id": "002f021aebecf4e90cc91905e5751ee4f88d8611",
+          "timestamp": "2026-12-20T13:37:15",
+          "witness": "merlion",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080731,
+          "id": "002f021bf79135fb07f4d3f824d33c84a7ade1fb",
+          "timestamp": "2026-12-20T13:37:18",
+          "witness": "blockforge",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080732,
+          "id": "002f021c008971a21856a3a062cfd9c155e901fe",
+          "timestamp": "2026-12-20T13:37:21",
+          "witness": "top.witness",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080733,
+          "id": "002f021d16bc2e8d460fdff08557f986480a4a05",
+          "timestamp": "2026-12-20T13:37:24",
+          "witness": "elmerlin",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080734,
+          "id": "002f021e54aa26adc41b0727f1fcb5a64350e5b3",
+          "timestamp": "2026-12-20T13:37:27",
+          "witness": "uykodusan",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080735,
+          "id": "002f021f5a1fde8eda30f6c96580470c5a24cf05",
+          "timestamp": "2026-12-20T13:37:30",
+          "witness": "alberto",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080736,
+          "id": "002f02206f4c0e40476ed5fa359785788d465b07",
+          "timestamp": "2026-12-20T13:37:33",
+          "witness": "rex",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080737,
+          "id": "002f0221fd6d00a2fd84722b772f4993468a58cf",
+          "timestamp": "2026-12-20T13:37:36",
+          "witness": "anti",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080738,
+          "id": "002f022225975b1e224b14d5b8dfc751fe807918",
+          "timestamp": "2026-12-20T13:37:39",
+          "witness": "nodeprime",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080739,
+          "id": "002f0223fae90ccf6faca116528a40198c019d1d",
+          "timestamp": "2026-12-20T13:37:42",
+          "witness": "boitata",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080740,
+          "id": "002f02241a2bdb00b4c3b77eeb7e8032b914beb2",
+          "timestamp": "2026-12-20T13:37:45",
+          "witness": "soyilaz",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080741,
+          "id": "002f02255c6c37ccfbbaad5fadaf02347b0a89da",
+          "timestamp": "2026-12-20T13:37:48",
+          "witness": "cryptobull",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080742,
+          "id": "002f022603970e6631f9e82f6af73e5fa9165a95",
+          "timestamp": "2026-12-20T13:37:51",
+          "witness": "waynebockts",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080743,
+          "id": "002f02274830bdfc9169ddf60f342f0bb075490b",
+          "timestamp": "2026-12-20T13:37:54",
+          "witness": "soyilaz",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080744,
+          "id": "002f022831d217a9680bc412d08fe2e3b9701e4f",
+          "timestamp": "2026-12-20T13:37:57",
+          "witness": "matus",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080745,
+          "id": "002f0229025e66b727ddec2203e739fea486c963",
+          "timestamp": "2026-12-20T13:38:00",
+          "witness": "greenmaster",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080746,
+          "id": "002f022ae9cdbdc13559702e4559dd0916635c98",
+          "timestamp": "2026-12-20T13:38:03",
+          "witness": "lukas123654",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080747,
+          "id": "002f022bc56f3a739c1b2fc074676db1b9b6b903",
+          "timestamp": "2026-12-20T13:38:06",
+          "witness": "chainguard",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080748,
+          "id": "002f022c75aa510e0558bbadaafd861802d513cb",
+          "timestamp": "2026-12-20T13:38:09",
+          "witness": "uykodusan",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080749,
+          "id": "002f022dcd1f5ada8b9fb613f692106c213c68f0",
+          "timestamp": "2026-12-20T13:38:12",
+          "witness": "top.witness",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080750,
+          "id": "002f022e971baad1c0ef895edeffc7ac375c06a5",
+          "timestamp": "2026-12-20T13:38:15",
+          "witness": "blockforge",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080751,
+          "id": "002f022fda129660e478c4353c96041be6f1c000",
+          "timestamp": "2026-12-20T13:38:18",
+          "witness": "whale",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080752,
+          "id": "002f0230f8660f7d12d683fd9d94280d9b29211d",
+          "timestamp": "2026-12-20T13:38:21",
+          "witness": "waynebockts",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080753,
+          "id": "002f0231820545f6c8a60c61079fe9d5321bc5bb",
+          "timestamp": "2026-12-20T13:38:24",
+          "witness": "nodeprime",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080754,
+          "id": "002f0232d6f16b908de02b68953e4f29409c4797",
+          "timestamp": "2026-12-20T13:38:27",
+          "witness": "cryptobull",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080755,
+          "id": "002f023323f6c4791c2dfb825f63950bcf398d13",
+          "timestamp": "2026-12-20T13:38:30",
+          "witness": "anti",
+          "txCount": 7,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080756,
+          "id": "002f023461c41cdd741139d399237371a548bb12",
+          "timestamp": "2026-12-20T13:38:33",
+          "witness": "merlion",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080757,
+          "id": "002f0235bba97fa7009b8fd58a091a5e0d5a416f",
+          "timestamp": "2026-12-20T13:38:36",
+          "witness": "alberto",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080758,
+          "id": "002f0236af4b5f3c6c9c78f67b3f6a2aaa6abb27",
+          "timestamp": "2026-12-20T13:38:39",
+          "witness": "rex",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080759,
+          "id": "002f023766f8ff99f782c410d2972d0fdd488482",
+          "timestamp": "2026-12-20T13:38:42",
+          "witness": "elmerlin",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080760,
+          "id": "002f0238f350dbd982bf83da3127e69f12ef4610",
+          "timestamp": "2026-12-20T13:38:45",
+          "witness": "cleesan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080761,
+          "id": "002f0239500e7c96d9aab97711fa6a3212093b83",
+          "timestamp": "2026-12-20T13:38:48",
+          "witness": "boitata",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080762,
+          "id": "002f023a515801a9f495eef40af8597614974177",
+          "timestamp": "2026-12-20T13:38:51",
+          "witness": "aliento",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080763,
+          "id": "002f023bf2eb413ad5b1409d65e24d86915a89d4",
+          "timestamp": "2026-12-20T13:38:54",
+          "witness": "alebrijes",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080764,
+          "id": "002f023c31d0176a32dde5d2adb708aad39d90a7",
+          "timestamp": "2026-12-20T13:38:57",
+          "witness": "greenmaster",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080765,
+          "id": "002f023db3e6a89898982fed16dd7fa16e6d222b",
+          "timestamp": "2026-12-20T13:39:00",
+          "witness": "uykodusan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080766,
+          "id": "002f023e605cc08ab1231cc070166fcd0f918115",
+          "timestamp": "2026-12-20T13:39:03",
+          "witness": "waynebockts",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080767,
+          "id": "002f023f3b8d9d5567c5ce4428b9334efce2278f",
+          "timestamp": "2026-12-20T13:39:06",
+          "witness": "boitata",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080768,
+          "id": "002f02408de8b456a62c2929ddd8d660e9995a46",
+          "timestamp": "2026-12-20T13:39:09",
+          "witness": "aliento",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080769,
+          "id": "002f024134eb249b869b2dcc88d4943a67be0aa9",
+          "timestamp": "2026-12-20T13:39:12",
+          "witness": "rex",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080770,
+          "id": "002f02421132de39b489089c48e3bd3c035b3438",
+          "timestamp": "2026-12-20T13:39:15",
+          "witness": "chainguard",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080771,
+          "id": "002f0243c7919fba0c2c0382323537bb6a507253",
+          "timestamp": "2026-12-20T13:39:18",
+          "witness": "alebrijes",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080772,
+          "id": "002f0244cd58cdf98a14b1d9d4a3364a79be3d17",
+          "timestamp": "2026-12-20T13:39:21",
+          "witness": "thorkellnft",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080773,
+          "id": "002f024521fe98a00761c4476682a8dc4a97ab51",
+          "timestamp": "2026-12-20T13:39:24",
+          "witness": "cryptobull",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080774,
+          "id": "002f0246f139939eba360699a2aa9859851f2f1b",
+          "timestamp": "2026-12-20T13:39:27",
+          "witness": "lukas123654",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080775,
+          "id": "002f0247045121c7720d46132770ae42bc735bd9",
+          "timestamp": "2026-12-20T13:39:30",
+          "witness": "soyilaz",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080776,
+          "id": "002f0248515ef0d2211eee3e2d4ffb14e0869f57",
+          "timestamp": "2026-12-20T13:39:33",
+          "witness": "nodeprime",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080777,
+          "id": "002f0249e98cf1b4e2508e6c9fd5d5ed1023d0cf",
+          "timestamp": "2026-12-20T13:39:36",
+          "witness": "top.witness",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080778,
+          "id": "002f024a129163c1697f31cb13b5d1b05d4c33db",
+          "timestamp": "2026-12-20T13:39:39",
+          "witness": "merlion",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080779,
+          "id": "002f024bf47c67ce367560aa535ddeefac28eed9",
+          "timestamp": "2026-12-20T13:39:42",
+          "witness": "anti",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080780,
+          "id": "002f024c62bbf75d9d88f4bb13ca09d40b9fc160",
+          "timestamp": "2026-12-20T13:39:45",
+          "witness": "alberto",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080781,
+          "id": "002f024da1b12b97931b901b79f6459df156314e",
+          "timestamp": "2026-12-20T13:39:48",
+          "witness": "cleesan",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080782,
+          "id": "002f024e683b389d22c6bf8510a829a333162c6c",
+          "timestamp": "2026-12-20T13:39:51",
+          "witness": "blockforge",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080783,
+          "id": "002f024fb5648b398aea05b2cdc69cd13270e7ae",
+          "timestamp": "2026-12-20T13:39:54",
+          "witness": "whale",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080784,
+          "id": "002f0250f0006513244e78151dc7f777a07511f0",
+          "timestamp": "2026-12-20T13:39:57",
+          "witness": "elmerlin",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080785,
+          "id": "002f02519fc08095f093fe5411aebb5d0a14041e",
+          "timestamp": "2026-12-20T13:40:00",
+          "witness": "chainguard",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080786,
+          "id": "002f0252c0305efd4f5efe32b7adef1844c565f5",
+          "timestamp": "2026-12-20T13:40:03",
+          "witness": "aliento",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080787,
+          "id": "002f02533d917dcc18e019587b6839efd30cf51d",
+          "timestamp": "2026-12-20T13:40:06",
+          "witness": "lukas123654",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080788,
+          "id": "002f025461ddf5b12238db6cf9e925627ef17975",
+          "timestamp": "2026-12-20T13:40:09",
+          "witness": "boitata",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080789,
+          "id": "002f0255023da873ffdd7fcd6c367cdce4cea016",
+          "timestamp": "2026-12-20T13:40:12",
+          "witness": "elmerlin",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080790,
+          "id": "002f02562d957b6555a1e4de4c68c3a40418f043",
+          "timestamp": "2026-12-20T13:40:15",
+          "witness": "whale",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080791,
+          "id": "002f0257d5e45718da54e39761397c36dbd10d03",
+          "timestamp": "2026-12-20T13:40:18",
+          "witness": "soyilaz",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080792,
+          "id": "002f02581b6fd33e13eea5dc27406334a29ac462",
+          "timestamp": "2026-12-20T13:40:21",
+          "witness": "uykodusan",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080793,
+          "id": "002f025940c8d6f9c59a7a0e5676e66b42aa9f10",
+          "timestamp": "2026-12-20T13:40:24",
+          "witness": "merlion",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080794,
+          "id": "002f025a057e3d8511f41e4f070fd54036fc3cba",
+          "timestamp": "2026-12-20T13:40:27",
+          "witness": "cleesan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080795,
+          "id": "002f025b17aa3e344aeee1e89805684be982fd3e",
+          "timestamp": "2026-12-20T13:40:30",
+          "witness": "waynebockts",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080796,
+          "id": "002f025c725c12290cd0f67ba52b51b5aefe70a5",
+          "timestamp": "2026-12-20T13:40:33",
+          "witness": "cryptobull",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080797,
+          "id": "002f025d61e1a2c073f779ac98c13fa4e4f2c63c",
+          "timestamp": "2026-12-20T13:40:36",
+          "witness": "nodeprime",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080798,
+          "id": "002f025eda9b0cd876146cb6c02da6c991c2f4e9",
+          "timestamp": "2026-12-20T13:40:39",
+          "witness": "greenmaster",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080799,
+          "id": "002f025ff28b44f7d698cc5e9865c680ae44e098",
+          "timestamp": "2026-12-20T13:40:42",
+          "witness": "rex",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080800,
+          "id": "002f0260d8e96a865ada657ecc6711e0c296a490",
+          "timestamp": "2026-12-20T13:40:45",
+          "witness": "anti",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080801,
+          "id": "002f0261506b31a26aa75a00f51071eea150912d",
+          "timestamp": "2026-12-20T13:40:48",
+          "witness": "alberto",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080802,
+          "id": "002f0262af1188626e9d71c0b2a45baec01a72f4",
+          "timestamp": "2026-12-20T13:40:51",
+          "witness": "arm.witness",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080803,
+          "id": "002f026378467c68bc3fcf7f4605082fd7910240",
+          "timestamp": "2026-12-20T13:40:54",
+          "witness": "top.witness",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080804,
+          "id": "002f0264fa1c9e8e951fbc9e988e75b68fcdea03",
+          "timestamp": "2026-12-20T13:40:57",
+          "witness": "blockforge",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080805,
+          "id": "002f02658eaf01b39d54611d440e0744035fae8b",
+          "timestamp": "2026-12-20T13:41:00",
+          "witness": "alebrijes",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080806,
+          "id": "002f026635c1500325f58304813e8fc959f6b751",
+          "timestamp": "2026-12-20T13:41:03",
+          "witness": "uykodusan",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080807,
+          "id": "002f0267f85d6bf027f51437c76fcf06722767f1",
+          "timestamp": "2026-12-20T13:41:06",
+          "witness": "boitata",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080808,
+          "id": "002f02681e5c5e9259dc9cb73fdc20eda87e8cfc",
+          "timestamp": "2026-12-20T13:41:09",
+          "witness": "blockforge",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080809,
+          "id": "002f0269b789eb345b6a85de8f03dc3d4eaede88",
+          "timestamp": "2026-12-20T13:41:12",
+          "witness": "merlion",
+          "txCount": 6,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080810,
+          "id": "002f026a3a3c53c99992deaa7635ebb0710c8f62",
+          "timestamp": "2026-12-20T13:41:15",
+          "witness": "soyilaz",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080811,
+          "id": "002f026b0c58cb513f5dcb57de3500058f29f049",
+          "timestamp": "2026-12-20T13:41:18",
+          "witness": "whale",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080812,
+          "id": "002f026cd9b4df17938c4531fea3566688f011bf",
+          "timestamp": "2026-12-20T13:41:21",
+          "witness": "waynebockts",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080813,
+          "id": "002f026dd9971fcceafbf9b8486b20ac4562cf58",
+          "timestamp": "2026-12-20T13:41:24",
+          "witness": "lukas123654",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080814,
+          "id": "002f026e11e19b4927eba4d42c58259e395b5948",
+          "timestamp": "2026-12-20T13:41:27",
+          "witness": "alebrijes",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080815,
+          "id": "002f026fd77ecd0b6bbe422c96d37d32128c1834",
+          "timestamp": "2026-12-20T13:41:30",
+          "witness": "cleesan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080816,
+          "id": "002f027057c67ab2dee4bac20dfa85306b3fee55",
+          "timestamp": "2026-12-20T13:41:33",
+          "witness": "aliento",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080817,
+          "id": "002f02714f0bc2f5ae7ae97eb3b1c6fe371ef587",
+          "timestamp": "2026-12-20T13:41:36",
+          "witness": "chainguard",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080818,
+          "id": "002f02725ad72f431c41328ba70f83548a74d04e",
+          "timestamp": "2026-12-20T13:41:39",
+          "witness": "juraj04",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080819,
+          "id": "002f0273df26479f24ec60ec383da7aa91b5227d",
+          "timestamp": "2026-12-20T13:41:42",
+          "witness": "anti",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080820,
+          "id": "002f02745e4e497c5156532997386b146fc376d9",
+          "timestamp": "2026-12-20T13:41:45",
+          "witness": "top.witness",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080821,
+          "id": "002f0275743ca4d42982a70740497041a656722e",
+          "timestamp": "2026-12-20T13:41:48",
+          "witness": "rex",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080822,
+          "id": "002f0276968a412bae3df8286cb9beb78a0161b2",
+          "timestamp": "2026-12-20T13:41:51",
+          "witness": "cryptobull",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080823,
+          "id": "002f027739319c66e339cfe67c9bd09d1b544663",
+          "timestamp": "2026-12-20T13:41:54",
+          "witness": "elmerlin",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080824,
+          "id": "002f02782cb5e02c46473fd9136b1f07b85faca2",
+          "timestamp": "2026-12-20T13:41:57",
+          "witness": "nodeprime",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080825,
+          "id": "002f0279e855bdde3349716031fded420d798b97",
+          "timestamp": "2026-12-20T13:42:00",
+          "witness": "alberto",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080826,
+          "id": "002f027a197b801ee13a3c4df519a460f8da0d3f",
+          "timestamp": "2026-12-20T13:42:03",
+          "witness": "greenmaster",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080827,
+          "id": "002f027be054f230c3e939e5e9cfd07da691f04b",
+          "timestamp": "2026-12-20T13:42:06",
+          "witness": "boitata",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080828,
+          "id": "002f027c290fa5da0eb5de34a2c95cca2b3c06a8",
+          "timestamp": "2026-12-20T13:42:09",
+          "witness": "anti",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080829,
+          "id": "002f027d7bf853c57b2586fa0ca497413c4fdd06",
+          "timestamp": "2026-12-20T13:42:12",
+          "witness": "nodeprime",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080830,
+          "id": "002f027e5e4afed16ff7d3feabc939eaa7443623",
+          "timestamp": "2026-12-20T13:42:15",
+          "witness": "merlion",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080831,
+          "id": "002f027fa98fa6f1b094d13ebfa8fb5b2272c94e",
+          "timestamp": "2026-12-20T13:42:18",
+          "witness": "blockforge",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080832,
+          "id": "002f0280ed182ddbc9a5fc29d45fc58e6d92956e",
+          "timestamp": "2026-12-20T13:42:21",
+          "witness": "alebrijes",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080833,
+          "id": "002f0281c13efb78ccd163b26ab5dc73e20a4632",
+          "timestamp": "2026-12-20T13:42:24",
+          "witness": "lukas123654",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080834,
+          "id": "002f028280191c5cdb87996d573d0b2d2bbbc593",
+          "timestamp": "2026-12-20T13:42:27",
+          "witness": "cleesan",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080835,
+          "id": "002f028333f0dfc986415015cfda497b74c575eb",
+          "timestamp": "2026-12-20T13:42:30",
+          "witness": "elmerlin",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080836,
+          "id": "002f028444d706b9d352c42f4860deca12dcd5d6",
+          "timestamp": "2026-12-20T13:42:33",
+          "witness": "chainguard",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080837,
+          "id": "002f02850801515bf5f2e3f1c0d38759816125af",
+          "timestamp": "2026-12-20T13:42:36",
+          "witness": "waynebockts",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080838,
+          "id": "002f0286a7c21ea50967fbd6a3d90433084554c6",
+          "timestamp": "2026-12-20T13:42:39",
+          "witness": "rex",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080839,
+          "id": "002f02875d1f18f904f38c6926b2a5cc76e8be14",
+          "timestamp": "2026-12-20T13:42:42",
+          "witness": "cryptobull",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080840,
+          "id": "002f02885591374105342e17a20026bc6ea06182",
+          "timestamp": "2026-12-20T13:42:45",
+          "witness": "thorkellnft",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080841,
+          "id": "002f0289bafbaf9f8d1265d8da32233e44118489",
+          "timestamp": "2026-12-20T13:42:48",
+          "witness": "top.witness",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080842,
+          "id": "002f028af0df2fea5df96e356ea1025fe2d8d654",
+          "timestamp": "2026-12-20T13:42:51",
+          "witness": "soyilaz",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080843,
+          "id": "002f028beb142eec3dd719191385fcdd1cb020c1",
+          "timestamp": "2026-12-20T13:42:54",
+          "witness": "greenmaster",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080844,
+          "id": "002f028c34ff0448c1147351a7081d3384747081",
+          "timestamp": "2026-12-20T13:42:57",
+          "witness": "whale",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080845,
+          "id": "002f028d1504520d99c1bce51f73b0de649bb95b",
+          "timestamp": "2026-12-20T13:43:00",
+          "witness": "alberto",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080846,
+          "id": "002f028e16320f5553ce118ba2b163e320e43140",
+          "timestamp": "2026-12-20T13:43:03",
+          "witness": "aliento",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080847,
+          "id": "002f028fa861f2ccced0fdc936db4596d93d0705",
+          "timestamp": "2026-12-20T13:43:06",
+          "witness": "uykodusan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080848,
+          "id": "002f0290060929c04223c5395e0f7b5c82468a31",
+          "timestamp": "2026-12-20T13:43:09",
+          "witness": "anti",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080849,
+          "id": "002f0291c117aa18fe3f8f5a664885329e2e53fc",
+          "timestamp": "2026-12-20T13:43:12",
+          "witness": "lukas123654",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080850,
+          "id": "002f0292f9dcf37668c3db7fdecbf38041a8f1fb",
+          "timestamp": "2026-12-20T13:43:15",
+          "witness": "alebrijes",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080851,
+          "id": "002f02937235a8129cfb5f03643cb70615105d2e",
+          "timestamp": "2026-12-20T13:43:18",
+          "witness": "elmerlin",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080852,
+          "id": "002f0294b63dbf0cf2074a3c6c56e19c518481a1",
+          "timestamp": "2026-12-20T13:43:21",
+          "witness": "alberto",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080853,
+          "id": "002f0295434dc3eef38a6d154017353e7fe013a8",
+          "timestamp": "2026-12-20T13:43:24",
+          "witness": "top.witness",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080854,
+          "id": "002f0296f9a40fdc8bc6ff79b7b63d68818cbee0",
+          "timestamp": "2026-12-20T13:43:27",
+          "witness": "uykodusan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080855,
+          "id": "002f029741f5166de77017edc854d857c27c7066",
+          "timestamp": "2026-12-20T13:43:30",
+          "witness": "rex",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080856,
+          "id": "002f029864c458a34e28a58660e1cad672e5a536",
+          "timestamp": "2026-12-20T13:43:33",
+          "witness": "stormwind",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080857,
+          "id": "002f0299720105bb293961cfaa151f195360279c",
+          "timestamp": "2026-12-20T13:43:36",
+          "witness": "nodeprime",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080858,
+          "id": "002f029af6d476d6460f2ced4bec4e1c80956922",
+          "timestamp": "2026-12-20T13:43:39",
+          "witness": "aliento",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080859,
+          "id": "002f029b0369197fb91fb5e01b92c8d7820c2793",
+          "timestamp": "2026-12-20T13:43:42",
+          "witness": "merlion",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080860,
+          "id": "002f029c813500ffbc69576263d37f2c708facb1",
+          "timestamp": "2026-12-20T13:43:45",
+          "witness": "whale",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080861,
+          "id": "002f029d79fa98cf0990386f1ce43b04f315b34c",
+          "timestamp": "2026-12-20T13:43:48",
+          "witness": "blockforge",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080862,
+          "id": "002f029e170192f3cd8525c0b30d613cc425929c",
+          "timestamp": "2026-12-20T13:43:51",
+          "witness": "chainguard",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080863,
+          "id": "002f029faadfe4e7513226c53234b10fa752f21d",
+          "timestamp": "2026-12-20T13:43:54",
+          "witness": "waynebockts",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080864,
+          "id": "002f02a09ebbe6fed69a0c86e1e970071b0aa77c",
+          "timestamp": "2026-12-20T13:43:57",
+          "witness": "greenmaster",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080865,
+          "id": "002f02a11e4b49609119d67453e4af3bef9c86fe",
+          "timestamp": "2026-12-20T13:44:00",
+          "witness": "cleesan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080866,
+          "id": "002f02a2e4ac0d564659c201372ce7dac28cd7f2",
+          "timestamp": "2026-12-20T13:44:03",
+          "witness": "boitata",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080867,
+          "id": "002f02a3b09cf4116a53fbf22d0937405bb7fb12",
+          "timestamp": "2026-12-20T13:44:06",
+          "witness": "soyilaz",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080868,
+          "id": "002f02a4882dd523ecc15077bf312d745ed4b5c6",
+          "timestamp": "2026-12-20T13:44:09",
+          "witness": "cryptobull",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080869,
+          "id": "002f02a523d4c64565e11f4d751c0a278a1a96f1",
+          "timestamp": "2026-12-20T13:44:12",
+          "witness": "alberto",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080870,
+          "id": "002f02a66f3d5a9f8191ded29e1a087c30135f0d",
+          "timestamp": "2026-12-20T13:44:15",
+          "witness": "boitata",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080871,
+          "id": "002f02a733db750f7bad58aff5f6dc283f67ac85",
+          "timestamp": "2026-12-20T13:44:18",
+          "witness": "aliento",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080872,
+          "id": "002f02a81335956dbad646f029d6c8755ae68956",
+          "timestamp": "2026-12-20T13:44:21",
+          "witness": "elmerlin",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080873,
+          "id": "002f02a9f0329af5e863ca62c9793d3936ebe737",
+          "timestamp": "2026-12-20T13:44:24",
+          "witness": "waynebockts",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080874,
+          "id": "002f02aae868eee0cb2e9843a6e80d2126393d91",
+          "timestamp": "2026-12-20T13:44:27",
+          "witness": "soyilaz",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080875,
+          "id": "002f02abf16b7c0ca8d1fd7d138fb5c930a139f0",
+          "timestamp": "2026-12-20T13:44:30",
+          "witness": "nodeprime",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080876,
+          "id": "002f02aca2f293efc640784c1d0256b8f2ac0106",
+          "timestamp": "2026-12-20T13:44:33",
+          "witness": "arm.witness",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080877,
+          "id": "002f02ad21345eddc3f1714c78a63b451fc02be1",
+          "timestamp": "2026-12-20T13:44:36",
+          "witness": "cleesan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080878,
+          "id": "002f02ae9c571b8278954c5223141cb32ec42b68",
+          "timestamp": "2026-12-20T13:44:39",
+          "witness": "anti",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080879,
+          "id": "002f02af6924c80d96ec7c07a2fdd00bb9c056ad",
+          "timestamp": "2026-12-20T13:44:42",
+          "witness": "greenmaster",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080880,
+          "id": "002f02b0667512d4b293a7df79afe35de3e0339b",
+          "timestamp": "2026-12-20T13:44:45",
+          "witness": "top.witness",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080881,
+          "id": "002f02b112d5de4033435b6f02923d08bbc97a88",
+          "timestamp": "2026-12-20T13:44:48",
+          "witness": "blockforge",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080882,
+          "id": "002f02b2c0772048e0bdbd13b20619e32a1618a4",
+          "timestamp": "2026-12-20T13:44:51",
+          "witness": "rex",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080883,
+          "id": "002f02b3769b4915d5c12d9ed76af9113e9aff5d",
+          "timestamp": "2026-12-20T13:44:54",
+          "witness": "uykodusan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080884,
+          "id": "002f02b4429eca48269e780491c40f3b71f4e690",
+          "timestamp": "2026-12-20T13:44:57",
+          "witness": "chainguard",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080885,
+          "id": "002f02b5da1c2f9c6bdca40693ef3f3c5af2935e",
+          "timestamp": "2026-12-20T13:45:00",
+          "witness": "lukas123654",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080886,
+          "id": "002f02b6d8e8280c1ca79a31ddd85306f1e32550",
+          "timestamp": "2026-12-20T13:45:03",
+          "witness": "merlion",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080887,
+          "id": "002f02b7084b575c8ca9a55611aa9cb617308de6",
+          "timestamp": "2026-12-20T13:45:06",
+          "witness": "alebrijes",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080888,
+          "id": "002f02b8fdf1239de73cb1cdfc895e6202352a87",
+          "timestamp": "2026-12-20T13:45:09",
+          "witness": "whale",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080889,
+          "id": "002f02b90b303d9e48fe7c6e59ba2251bd9178d2",
+          "timestamp": "2026-12-20T13:45:12",
+          "witness": "cryptobull",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080890,
+          "id": "002f02ba8c03464125501077e105ad179d47d1ae",
+          "timestamp": "2026-12-20T13:45:15",
+          "witness": "waynebockts",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080891,
+          "id": "002f02bb00f6b297f179d014139a3ffd21fdcab6",
+          "timestamp": "2026-12-20T13:45:18",
+          "witness": "blockforge",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080892,
+          "id": "002f02bc7c68cd68e6805fcc7a33cb009d727fec",
+          "timestamp": "2026-12-20T13:45:21",
+          "witness": "soyilaz",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080893,
+          "id": "002f02bde9467f8b930ba2fe11d65450ba58da4b",
+          "timestamp": "2026-12-20T13:45:24",
+          "witness": "elmerlin",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080894,
+          "id": "002f02be0ed4bd9511f2e7cfad1a74290c0cd499",
+          "timestamp": "2026-12-20T13:45:27",
+          "witness": "nodeprime",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080895,
+          "id": "002f02bfa6f7dfac9414d616043b31becabbd857",
+          "timestamp": "2026-12-20T13:45:30",
+          "witness": "anti",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080896,
+          "id": "002f02c0d6f6f1b8034ee7227773fd224e6117de",
+          "timestamp": "2026-12-20T13:45:33",
+          "witness": "top.witness",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080897,
+          "id": "002f02c1d1ce08330bfa2813e06960efd76b597b",
+          "timestamp": "2026-12-20T13:45:36",
+          "witness": "merlion",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080898,
+          "id": "002f02c26c24dc8a64ac4979d95591108cf06911",
+          "timestamp": "2026-12-20T13:45:39",
+          "witness": "chainguard",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080899,
+          "id": "002f02c331245e300d907a1ebd596addacba2e55",
+          "timestamp": "2026-12-20T13:45:42",
+          "witness": "boitata",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080900,
+          "id": "002f02c4385b5b17def33ef5d9a8b44b37886399",
+          "timestamp": "2026-12-20T13:45:45",
+          "witness": "katka7",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080901,
+          "id": "002f02c50f4a2f05979c036e532476b21c659d61",
+          "timestamp": "2026-12-20T13:45:48",
+          "witness": "aliento",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080902,
+          "id": "002f02c6180d7f5eeda8353d324122d523b375d3",
+          "timestamp": "2026-12-20T13:45:51",
+          "witness": "whale",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080903,
+          "id": "002f02c770960e0aa187b3385906a30c0ce9ee06",
+          "timestamp": "2026-12-20T13:45:54",
+          "witness": "greenmaster",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080904,
+          "id": "002f02c826bf39e86e26ba1a9ac37bbe18110227",
+          "timestamp": "2026-12-20T13:45:57",
+          "witness": "rex",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080905,
+          "id": "002f02c94052b2a57d0c194cb4d8865ee462fd4f",
+          "timestamp": "2026-12-20T13:46:00",
+          "witness": "uykodusan",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080906,
+          "id": "002f02ca7cb56fc86af8a8919e89493b99ccbcf0",
+          "timestamp": "2026-12-20T13:46:03",
+          "witness": "cryptobull",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080907,
+          "id": "002f02cb9d5bd7d14b49877d07f9d4bdf44d610d",
+          "timestamp": "2026-12-20T13:46:06",
+          "witness": "alberto",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080908,
+          "id": "002f02cc197a084ef8440af23c39bbfc354331f4",
+          "timestamp": "2026-12-20T13:46:09",
+          "witness": "cleesan",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080909,
+          "id": "002f02cdb8c987a0fd4a21a59f38d7acb27e8f83",
+          "timestamp": "2026-12-20T13:46:12",
+          "witness": "alebrijes",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080910,
+          "id": "002f02ce7ee9d74d0684c134c6a1128f7751f900",
+          "timestamp": "2026-12-20T13:46:15",
+          "witness": "lukas123654",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080911,
+          "id": "002f02cfa68f1b98b2487ae474252b84c30d5885",
+          "timestamp": "2026-12-20T13:46:18",
+          "witness": "anti",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080912,
+          "id": "002f02d0182df3af047ac790ae87792f31f39f75",
+          "timestamp": "2026-12-20T13:46:21",
+          "witness": "greenmaster",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080913,
+          "id": "002f02d1f37bdbcbb050929791b63e34cdcb4c4d",
+          "timestamp": "2026-12-20T13:46:24",
+          "witness": "top.witness",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080914,
+          "id": "002f02d2ab9174cb5a64b5e8ed4018a6988fc5e8",
+          "timestamp": "2026-12-20T13:46:27",
+          "witness": "soyilaz",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080915,
+          "id": "002f02d37f165d5abd6f0d8ffba33f8384aae487",
+          "timestamp": "2026-12-20T13:46:30",
+          "witness": "uykodusan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080916,
+          "id": "002f02d45e63a5f4014b9aec2d6738b9f33a0dd9",
+          "timestamp": "2026-12-20T13:46:33",
+          "witness": "chainguard",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080917,
+          "id": "002f02d58477b66ff979bfeb836d1d61a03bf1d1",
+          "timestamp": "2026-12-20T13:46:36",
+          "witness": "blockforge",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080918,
+          "id": "002f02d609a2ef1aa9f733ede5a4bb10cd4e4ec8",
+          "timestamp": "2026-12-20T13:46:39",
+          "witness": "cryptobull",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080919,
+          "id": "002f02d790c5517718009b112066e949f5d0ff36",
+          "timestamp": "2026-12-20T13:46:42",
+          "witness": "whale",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080920,
+          "id": "002f02d827d6d4fe7a998852d580cae7f90f42cf",
+          "timestamp": "2026-12-20T13:46:45",
+          "witness": "aliento",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080921,
+          "id": "002f02d906f470fa5482545aa7fd9a94c2644923",
+          "timestamp": "2026-12-20T13:46:48",
+          "witness": "thorkellnft",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080922,
+          "id": "002f02dab5dd3109af674e157430683cd52fb95b",
+          "timestamp": "2026-12-20T13:46:51",
+          "witness": "nodeprime",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080923,
+          "id": "002f02db2c63168d069414b76bf8418165dd43ff",
+          "timestamp": "2026-12-20T13:46:54",
+          "witness": "boitata",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080924,
+          "id": "002f02dcff9ce6f20707bb271c7cdd25ffc1da0b",
+          "timestamp": "2026-12-20T13:46:57",
+          "witness": "merlion",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080925,
+          "id": "002f02ddef8dd2b3168754647d849281ba0d9b3f",
+          "timestamp": "2026-12-20T13:47:00",
+          "witness": "lukas123654",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080926,
+          "id": "002f02de87a161d559a7bf170a7c8e15f830c914",
+          "timestamp": "2026-12-20T13:47:03",
+          "witness": "alebrijes",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080927,
+          "id": "002f02df1aa199bd30c15611e0b37848dfe68cf4",
+          "timestamp": "2026-12-20T13:47:06",
+          "witness": "rex",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080928,
+          "id": "002f02e0ba1a810b62709091f8adfe8fe6869b11",
+          "timestamp": "2026-12-20T13:47:09",
+          "witness": "cleesan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080929,
+          "id": "002f02e1e064e97dc075ef0d39cbc4b629455c2e",
+          "timestamp": "2026-12-20T13:47:12",
+          "witness": "elmerlin",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080930,
+          "id": "002f02e206262a66b177536341cec193e1fcc9f1",
+          "timestamp": "2026-12-20T13:47:15",
+          "witness": "alberto",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080931,
+          "id": "002f02e3daa1a37504b9fe88cab964b12664c738",
+          "timestamp": "2026-12-20T13:47:18",
+          "witness": "waynebockts",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080932,
+          "id": "002f02e4bb6f147c5ff9a96ff309c5d817f725a9",
+          "timestamp": "2026-12-20T13:47:21",
+          "witness": "uykodusan",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080933,
+          "id": "002f02e5f41981bede72bfa0c41d092b61c45766",
+          "timestamp": "2026-12-20T13:47:24",
+          "witness": "alberto",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080934,
+          "id": "002f02e67d0e65297787c5670e47153c9498cf6f",
+          "timestamp": "2026-12-20T13:47:27",
+          "witness": "greenmaster",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080935,
+          "id": "002f02e71e0e079938b094825254265ff4fc81f4",
+          "timestamp": "2026-12-20T13:47:30",
+          "witness": "anti",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080936,
+          "id": "002f02e81da153360b968abc19793f7703af012e",
+          "timestamp": "2026-12-20T13:47:33",
+          "witness": "whale",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080937,
+          "id": "002f02e96783bcf55066c51991bf37fc7d317df9",
+          "timestamp": "2026-12-20T13:47:36",
+          "witness": "boitata",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080938,
+          "id": "002f02eaa9effbe312c72b0cad92a6f7e5af573f",
+          "timestamp": "2026-12-20T13:47:39",
+          "witness": "aliento",
+          "txCount": 4,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080939,
+          "id": "002f02ebe32ca7e3b6a0b18fd63ab46eb63e7b4f",
+          "timestamp": "2026-12-20T13:47:42",
+          "witness": "elmerlin",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080940,
+          "id": "002f02ec9d75ccb2ecf332613ac9195721009085",
+          "timestamp": "2026-12-20T13:47:45",
+          "witness": "cleesan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080941,
+          "id": "002f02ed6af2a0592d276beb15307f07f49fed0c",
+          "timestamp": "2026-12-20T13:47:48",
+          "witness": "merlion",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080942,
+          "id": "002f02ee646b94fb11b1948e88ea1c44c09b8bc7",
+          "timestamp": "2026-12-20T13:47:51",
+          "witness": "soyilaz",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080943,
+          "id": "002f02ef1a0e222a0737476f27ad8f1f17a21d54",
+          "timestamp": "2026-12-20T13:47:54",
+          "witness": "waynebockts",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080944,
+          "id": "002f02f04ad152dcd2dc5df8d9af6a52faded5ac",
+          "timestamp": "2026-12-20T13:47:57",
+          "witness": "arm.witness",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080945,
+          "id": "002f02f111421b92647442ef6af7ea1303f9f563",
+          "timestamp": "2026-12-20T13:48:00",
+          "witness": "top.witness",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080946,
+          "id": "002f02f296f2e9d699e8e2167f4a70f5df3b880e",
+          "timestamp": "2026-12-20T13:48:03",
+          "witness": "nodeprime",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080947,
+          "id": "002f02f3723b264eee9eca599edfddf95b97da8d",
+          "timestamp": "2026-12-20T13:48:06",
+          "witness": "lukas123654",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080948,
+          "id": "002f02f430508d109b757d6102474b108666345a",
+          "timestamp": "2026-12-20T13:48:09",
+          "witness": "chainguard",
+          "txCount": 3,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080949,
+          "id": "002f02f58482a09514465250254b89900e8d2816",
+          "timestamp": "2026-12-20T13:48:12",
+          "witness": "cryptobull",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080950,
+          "id": "002f02f6ac46201c06e143824b12c84991d404ef",
+          "timestamp": "2026-12-20T13:48:15",
+          "witness": "rex",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080951,
+          "id": "002f02f749a60eaa2eed0bda99ffcf274feeed59",
+          "timestamp": "2026-12-20T13:48:18",
+          "witness": "blockforge",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080952,
+          "id": "002f02f8f592091e0c5782756a38e9f3004b2657",
+          "timestamp": "2026-12-20T13:48:21",
+          "witness": "alebrijes",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080953,
+          "id": "002f02f9b8fd1727cb08c6801152315c227bf2ec",
+          "timestamp": "2026-12-20T13:48:24",
+          "witness": "chainguard",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080954,
+          "id": "002f02faaee0dea2ab6980352b313ccc0a5d9ffc",
+          "timestamp": "2026-12-20T13:48:27",
+          "witness": "boitata",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080955,
+          "id": "002f02fb0a6bee5b4d5d0666abad724858bbc626",
+          "timestamp": "2026-12-20T13:48:30",
+          "witness": "rex",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080956,
+          "id": "002f02fc8589ecac7fe1c1b1872ade80334d52da",
+          "timestamp": "2026-12-20T13:48:33",
+          "witness": "cleesan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080957,
+          "id": "002f02fdbfead3bd32dab8155b4d762575a9a015",
+          "timestamp": "2026-12-20T13:48:36",
+          "witness": "top.witness",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080958,
+          "id": "002f02fe072990af7d8ce639fd1cd514acc5d92e",
+          "timestamp": "2026-12-20T13:48:39",
+          "witness": "aliento",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080959,
+          "id": "002f02ffb23f4361934e2a69fdfffedec91c7266",
+          "timestamp": "2026-12-20T13:48:42",
+          "witness": "alberto",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080960,
+          "id": "002f03004d9d07b4225b6db52d32b8cdd97420e4",
+          "timestamp": "2026-12-20T13:48:45",
+          "witness": "lukas123654",
+          "txCount": 2,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080961,
+          "id": "002f03019b470bc1b808533ecead1e8028d42558",
+          "timestamp": "2026-12-20T13:48:48",
+          "witness": "uykodusan",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080962,
+          "id": "002f0302d93624d494a861aaa87f09a65e3a1ee7",
+          "timestamp": "2026-12-20T13:48:51",
+          "witness": "whale",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080963,
+          "id": "002f0303b85afff53b5a4a518152931b1aa32a17",
+          "timestamp": "2026-12-20T13:48:54",
+          "witness": "greenmaster",
+          "txCount": 1,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080964,
+          "id": "002f03041b2e3e04583964844957073fd81d52a1",
+          "timestamp": "2026-12-20T13:48:57",
+          "witness": "waynebockts",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080965,
+          "id": "002f0305e6b866a8b42a005976eff2798cf44095",
+          "timestamp": "2026-12-20T13:49:00",
+          "witness": "cryptobull",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080966,
+          "id": "002f0306e514cb98ae614fd050519b14d0f31a43",
+          "timestamp": "2026-12-20T13:49:03",
+          "witness": "soyilaz",
+          "txCount": 0,
+          "gapBefore": 0
+        },
+        {
+          "num": 3080967,
+          "id": "002f03075f06c2dc418ef4e26ae287b89cf3a0cd",
+          "timestamp": "2026-12-20T13:49:06",
+          "witness": "nodeprime",
+          "txCount": 0,
+          "gapBefore": 0
+        }
+      ],
+      "perWitness": {
+        "alebrijes": 14,
+        "top.witness": 15,
+        "lukas123654": 15,
+        "whale": 15,
+        "alberto": 15,
+        "anti": 14,
+        "waynebockts": 15,
+        "cleesan": 15,
+        "blockforge": 14,
+        "merlion": 14,
+        "uykodusan": 15,
+        "aliento": 15,
+        "elmerlin": 13,
+        "greenmaster": 14,
+        "chainguard": 14,
+        "boitata": 14,
+        "nodeprime": 14,
+        "arm.witness": 5,
+        "rex": 14,
+        "soyilaz": 14,
+        "cryptobull": 14,
+        "thorkellnft": 4,
+        "matus": 1,
+        "juraj04": 1,
+        "stormwind": 1,
+        "katka7": 1
+      },
+      "txTotal": 283,
+      "missedSlotsInWindow": 0,
+      "spanSec": 897,
+      "first": 3080668,
+      "last": 3080967,
+      "windowSize": 300
+    },
+    "errors": []
+  }
+}
